@@ -3,7 +3,7 @@
 <meta name="baidu-site-verification" content="codeva-1LqF6U7E8F">
 <meta name="baidu-site-verification" content="codeva-EmovkkyW62">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dafa Works — 免费 AI 情报与 Agent 支付日报</title><meta name="description" content="每天更新的 AI 免费资讯与 Agent 付费协议资讯，只收最新、最热、能直接用的。免费资料包关注 X 即可解锁。">
+<title>Dafa Works — 免费 AI 情报与 Agent 支付日报</title><meta name="description" content="每天更新的 AI 免费资讯与 Agent 付费协议资讯。完成两步免费解锁资料包：粘贴帖子链接 + 关注 X。">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fbfaf8;color:#1a1d21}
 main{max-width:760px;margin:0 auto;padding:56px 22px}.brand{letter-spacing:.18em;color:#b3541e;font-weight:700;font-size:14px}
@@ -22,45 +22,90 @@ dialog{border:1px solid #e6e8ec;border-radius:18px;max-width:440px;width:92vw;pa
 footer{margin-top:44px;padding-top:20px;border-top:1px solid #e6e8ec;color:#5c6470;line-height:1.9;font-size:14px}
 footer a{color:#1a1d21}
 </style></head><body><main>
+<style>
+body{background:linear-gradient(135deg,#fdf3ec,#fbfaf8 55%,#eef4fb)}
+.win{background:#fff;border:1px solid #f0ddd2;border-radius:22px;box-shadow:0 18px 50px rgba(179,84,30,.13);overflow:hidden;margin-top:10px}
+.winbar{display:flex;align-items:center;gap:8px;padding:13px 18px;border-bottom:1px solid #f6e7dd;color:#5c6470;font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%}
+.winbody{display:grid;grid-template-columns:1.25fr .85fr;gap:34px;padding:36px}
+@media(max-width:680px){.winbody{grid-template-columns:1fr;padding:24px}}
+.stepnum{display:inline-flex;width:26px;height:26px;border:1px solid #e6c9b8;border-radius:50%;align-items:center;justify-content:center;color:#b3541e;font-size:13px;margin-right:10px;vertical-align:middle}
+.steprow{border-top:1px solid #f6e7dd;padding:22px 0 4px;margin-top:22px}
+.steprow h3{margin:0 0 8px;font-size:18px}.steprow p{color:#5c6470;line-height:1.7;margin:0 0 14px 36px}
+.steprow .in{margin-left:36px}
+input[type=text]{width:100%;padding:13px 16px;border:1px solid #e6c9b8;border-radius:12px;font-size:15px;background:#fffaf6}
+.inside{background:#fdf3ec;border:1px solid #f0ddd2;border-radius:18px;padding:26px;text-align:center;height:fit-content}
+.inside .folder{font-size:52px}.inside h3{margin:8px 0}
+.bar{height:8px;background:#f3ddcf;border-radius:99px;overflow:hidden;margin:16px 0}
+.bar i{display:block;height:100%;width:0;background:#b3541e;border-radius:99px;transition:width .3s}
+.inside ul{text-align:left;line-height:2;list-style:none;padding:0;margin:10px 0 20px}
+.inside .btn{width:100%;padding:14px;font-size:16px;border-radius:99px}
+#content{display:none}
+</style>
+<div class="win">
+<div class="winbar"><span class="dot" style="background:#f2a7bb"></span><span class="dot" style="background:#c9a7eb"></span><span class="dot" style="background:#8fd6c2"></span>
+<span style="flex:1;text-align:center">免费资料包 · Dafa Works</span></div>
+<div class="winbody">
+<div>
 <div class="brand">DAFA WORKS</div>
-<h1>每天一份能用的免费信息，<br>攒成一份能领的清单</h1>
-<p class="sub">AI 免费额度、限免窗口、Agent 付费协议进展——每天核实、标来源、给直达链接。不凑数，不炒冷饭。</p>
-<div class="stats">
-<div class="stat"><b>12 期</b><span>两刊累计</span></div>
-<div class="stat"><b>112 条</b><span>已核实条目</span></div>
-<div class="stat"><b>每天</b><span>上午更新</span></div>
+<h1 style="font-size:30px">本周还能领的 AI 免费额度清单</h1>
+<p class="sub">近 7 天 112 条已核实条目里筛出的免费额度与限免，附截止时间和领取直达链接。完成下面两步，清单免费打开。进度只存在你自己的设备上。</p>
+
+<div class="steprow"><h3><span class="stepnum">1</span>粘贴把你带到这里的帖子链接</h3>
+<p>复制 @tudou9519 在 X 上发布的帖子链接粘贴到下面。其他账号的帖子不算。</p>
+<div class="in"><input type="text" id="postlink" placeholder="https://x.com/tudou9519/status/..." oninput="check()"></div></div>
+
+<div class="steprow"><h3><span class="stepnum">2</span>关注我的 X</h3>
+<p>关注 @tudou9519，每天的免费窗口先在 X 上提醒，新清单也在那里首发。</p>
+<div class="in"><a class="btn ghost" href="https://x.com/tudou9519" target="_blank" rel="noopener">在 X 上关注 ↗</a>
+<p style="margin:14px 0 0"><label style="color:#5c6470"><input type="checkbox" id="followed" disabled onchange="check()"> 我已关注 @tudou9519</label></p></div></div>
 </div>
 
+<div class="inside"><div class="folder">📁</div><h3>里面有什么</h3>
+<div class="bar"><i id="barfill"></i></div>
+<p class="meta" id="progress">已完成 0 / 2 步</p>
+<ul><li>🧡 本周还能领的 AI 免费额度清单</li>
+<li>🧡 x402 真实结算与巨头动态案例库</li>
+<li>🧡 今日两刊完整一期入口</li></ul>
+<button class="btn" id="unlockbtn" disabled onclick="unlock()">🔒 完成两步后解锁</button>
+</div>
+</div></div>
+
+<div id="content">
 <h2>免费资料包</h2>
 <div class="card"><h3>📁 本周还能领的 AI 免费额度清单</h3>
-<p>从 dafa 日报近 7 天存档里筛出的免费额度与限免，按日期倒序，附领取直达链接与避坑提醒。每天随日报刷新。</p>
-<p class="lock">🔒 关注 X 免费解锁</p>
-<button class="btn" onclick="openUnlock('packs/free-ai.html')">免费解锁</button></div>
-
+<p>从 dafa 日报近 7 天存档汇总，按日期倒序，附领取直达链接与避坑提醒。每天随日报刷新。</p>
+<a class="btn" href="packs/free-ai.html">打开清单 →</a></div>
 <div class="card"><h3>📁 x402 真实结算与巨头动态案例库</h3>
-<p>Agent 自己付钱买 API，到底跑通没有？收录生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
-<p class="lock">🔒 关注 X 免费解锁</p>
-<button class="btn" onclick="openUnlock('packs/x402-cases.html')">免费解锁</button></div>
-
+<p>生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
+<a class="btn" href="packs/x402-cases.html">打开案例库 →</a></div>
 <h2>今日两刊（12-21）</h2>
 <div class="card"><h3>dafa · MOSS 限免今天下午收窗、明天新模型接棒 + 蚂蚁数科冬促 2000 Credits + 10 亿 Token 其实值 42 美元</h3><ul><li><span class="tag">限时活动</span> 模思 MOSS：VL/Live 限免今天 15:00 收窗，明天 15:00 MOVA-1.1 音视频模型限免上线</li><li><span class="tag">新用户赠额</span> 蚂蚁数科 DTMaaS 冬促：新客免费 2000 Credits，通调文本/图像/视频模型</li><li><span class="tag">新用户赠额</span> Articul8 Bivia「10 亿免费 Token」：前 1 万名可领，折算约值 42 美元，是决策模型</li></ul>
 <a class="btn ghost" href="https://dafa.loc.cc/">看完整一期 →</a></div>
 <div class="card"><h3>x402 · 无人付款 2 秒结算，17,803 次敲门只成 7 笔：机器支付的真假需求同日对照</h3><ul><li><span class="tag">真实结算</span> CleanWeb 生产日志：402 报价到结算 2 秒，24 小时 3 笔无人结算</li><li><span class="tag">市场数据</span> Agoreum 72 小时日志：17,803 次付款请求只结算 7 笔、2 个买家钱包</li><li><span class="tag">巨头接入</span> Stripe 官方推出 Vault：Agent 用 agentic token 付款，不碰真实卡号</li></ul>
 <a class="btn ghost" href="https://x402.loc.cc/">看完整一期 →</a></div>
+</div>
 
-<dialog id="unlock"><h3 style="margin-top:0">免费解锁资料包</h3>
-<p style="color:#5c6470;line-height:1.7">关注后清单直接打开。进度只存在你自己的设备上。</p>
-<div class="step"><b>关注 X</b><br><a href="https://x.com/tudou9519" target="_blank" rel="noopener">@tudou9519</a>，每天的免费窗口先在 X 上提醒。<br>
-<label><input type="checkbox" id="followed" onchange="document.getElementById('go').disabled=!this.checked"> 我已关注 @tudou9519</label></div>
-<button class="btn" id="go" disabled onclick="location.href=window._pack">解锁清单</button>
-<button class="btn ghost" onclick="document.getElementById('unlock').close()">先看看</button>
-</dialog>
 <script>
-function openUnlock(pack){
-  if(localStorage.getItem('dafaworks-unlocked')==='1'){location.href=pack;return;}
-  window._pack=pack;
-  document.getElementById('go').addEventListener('click',function(){localStorage.setItem('dafaworks-unlocked','1');});
-  document.getElementById('unlock').showModal();
+function step1(){var v=document.getElementById('postlink').value.trim();
+  return /x\.com\/tudou9519\/status\/\d+/.test(v);}
+function check(){
+  var s1=step1(), box=document.getElementById('followed');
+  box.disabled=!s1; if(!s1) box.checked=false;
+  var done=(s1?1:0)+(box.checked?1:0);
+  document.getElementById('progress').textContent='已完成 '+done+' / 2 步';
+  document.getElementById('barfill').style.width=(done*50)+'%';
+  var btn=document.getElementById('unlockbtn');
+  btn.disabled=done<2;
+  btn.textContent=done<2?'🔒 完成两步后解锁':'解锁资料包 →';
+}
+function unlock(){
+  localStorage.setItem('dafaworks-unlocked','1');
+  document.getElementById('content').style.display='block';
+  document.getElementById('content').scrollIntoView({behavior:'smooth'});
+}
+if(localStorage.getItem('dafaworks-unlocked')==='1'){
+  document.getElementById('content').style.display='block';
 }
 </script>
 <footer>联系：<a href="mailto:support@dafaworks.com">support@dafaworks.com</a><br>

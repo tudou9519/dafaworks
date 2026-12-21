@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="baidu-site-verification" content="codeva-t1dMDFFRKT">
+<meta name="baidu-site-verification" content="codeva-1LqF6U7E8F">
+<meta name="baidu-site-verification" content="codeva-EmovkkyW62">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>x402 真实结算与巨头动态案例库</title><meta name="description" content="Agent 付费协议 x402 的真实结算日志、市场数据与巨头接入案例，标来源与日期。">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fbfaf8;color:#1a1d21}
+main{max-width:760px;margin:0 auto;padding:56px 22px}.brand{letter-spacing:.18em;color:#b3541e;font-weight:700;font-size:14px}
+h1{font-size:32px;line-height:1.35;margin:12px 0}.sub{color:#5c6470;line-height:1.75}
+.stats{display:flex;gap:12px;margin:26px 0}.stat{flex:1;background:#fff;border:1px solid #e6e8ec;border-radius:14px;padding:16px;text-align:center}
+.stat b{font-size:24px;display:block}.stat span{color:#5c6470;font-size:13px}
+h2{margin:36px 0 14px;font-size:20px}.card{background:#fff;border:1px solid #e6e8ec;border-radius:16px;padding:22px;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18px;line-height:1.5}.card p{color:#5c6470;line-height:1.7;margin:6px 0}
+ul{line-height:1.9;padding-left:18px}.tag{background:#fdf0e6;color:#b3541e;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:600;white-space:nowrap}
+.btn{display:inline-block;background:#b3541e;color:#fff;border:0;border-radius:10px;padding:11px 20px;font-size:15px;cursor:pointer;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:not-allowed}.btn.ghost{background:#fff;color:#b3541e;border:1px solid #b3541e}
+.lock{color:#5c6470;font-size:14px}
+dialog{border:1px solid #e6e8ec;border-radius:18px;max-width:440px;width:92vw;padding:28px}dialog::backdrop{background:rgba(0,0,0,.45)}
+.step{border:1px solid #e6e8ec;border-radius:12px;padding:14px 16px;margin:12px 0;line-height:1.7}
+.meta{color:#5c6470;font-size:13.5px;line-height:1.65}.detail{line-height:1.8;color:#33383f}
+footer{margin-top:44px;padding-top:20px;border-top:1px solid #e6e8ec;color:#5c6470;line-height:1.9;font-size:14px}
+footer a{color:#1a1d21}
+</style></head><body><main>
+<div class="brand">DAFA WORKS · 免费资料包</div>
+<h1>x402 真实结算与巨头动态案例库</h1>
+<p class="sub">从 x402 · Agent 付费协议日报存档汇总，只收真实结算、市场数据、巨头接入与生态数据四类硬信号。</p>
+<p class="sub">共 24 条，更新于 2026-12-21。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
+<h2>2026-12-21</h2><div class="card"><h3><span class="tag">真实结算</span> CleanWeb 生产日志：402 报价到结算 2 秒，24 小时 3 笔无人结算</h3>
+<p class="detail">12 月 20 日 CleanWeb 公布其生产网关（Coinbase CDP x402 Bazaar）的真实日志：01:40:27 UTC Agent 路由请求收到 HTTP 402 报价，01:40:28 Coinbase CDP verify 返回 200，01:40:29 settle 返回 200、重试请求拿到内容，全程 2 秒、无人参与；24 小时内共完成 3 笔这样的自主结算，没有注册表单、没有 API key 后台、没有月度订阅。其 4 个 Bazaar 端点已在 Base、Polygon、Arbitrum、Solana 上线，定价 $0.001–$0.035 USDC/次，自述 PyPI 与 npm 包累计安装 52,700+。这是厂商自述、笔数很小，但它是主网生产日志而非演示：证明「Agent 自己付钱买 API」的技术闭环已成立，瓶颈不在协议而在需求。</p>
+<p class="meta">技术闭环已通，3 笔/天的量级说明瓶颈是真买家不是协议<br>来源：CleanWeb / DEV Community（12-20，厂商自述日志） · 2026-12-21</p>
+<a class="btn ghost" href="https://dev.to/nohosa/our-first-autonomous-m2m-usdc-payments-via-coinbase-cdp-x402-bazaar-zero-humans-involved-2c30" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> Agoreum 72 小时日志：17,803 次付款请求只结算 7 笔、2 个买家钱包</h3>
+<p class="detail">据 x402 Daily 12 月 20 日转引，Agent 任务市场 Agoreum 12 月 19 日公布 72 小时日志分析：付费端点收到 17,803 次 x402 付款请求，只有 7 笔调用真正结算，来自 2 个不同的买家钱包。其应对措施很说明问题：任务上架前先验证买家在 Base 上的钱包里确实持有全额预算，再派发工作——先证明钱存在，再干活。与昨日卖家 Agent Reader「2.4 万次请求只结算 25 笔」同向：当前敲门的绝大多数是目录探针、监控与围观者，402 报价数严重高估需求，卖家开始把「验资」前置到目录层。</p>
+<p class="meta">与昨日卖家账本互证：流量是探针的，买家以个位数计<br>来源：x402 Daily Ep 27 转引 Agoreum（12-19 日志，单一来源） · 2026-12-21</p>
+<a class="btn ghost" href="https://dev.to/scriptmasterlabs01/x402-daily-ep-27-agents-paid-with-zero-humans-3-settlements-in-2-seconds-47547-verified-payable-3811" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Stripe 官方推出 Vault：Agent 用 agentic token 付款，不碰真实卡号</h3>
+<p class="detail">12 月 18 日 Stripe 官方发布 Stripe Vault（已上线产品，非预览）：把支付凭证保管扩展到所有交易，包括 Agent 交易——无论是否在 Stripe 上处理。核心是对 Agent 场景的适配：Agent 需要一种专用凭证（agentic token）代表买家付款，并让卡网络识别这是 Agent 发起的购买。开发者用一组 API 即可为 Agent 在 Visa 与 Mastercard 上签发 agentic token 与单次密码图（cryptogram），Stripe 明确支持 Visa Intelligent Commerce 与 Mastercard Agent Pay 的连接；Agent 全程不接触真实卡号。Stripe 自述已保管超 120 亿个卡网络 token、为 PCI Level 1 服务商，存卡不锁定处理商、可迁移到其他 PCI DSS Level 1 提供商。卡轨道的打法与 x402 相反：不绕开卡网络，而是把 Agent 身份与授权塞进现有 token 体系。</p>
+<p class="meta">卡轨道巨头把 Agent 授权做进 token 层，与稳定币轨道正面竞争<br>来源：Stripe 官方博客（12-18） · 2026-12-21</p>
+<a class="btn ghost" href="https://stripe.com/blog/introducing-stripe-vault" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 端点目录快照：验证可付 47,547 个，单日 +117</h3>
+<p class="detail">HIVE402 目录 12 月 20 日 06:40 UTC 快照：47,547 个端点验证可付、1,989 个运营者、8 条支付轨道；据该来源与 12 月 19 日（47,430 / 1,982）相比，验证可付 +117、运营者 +7。「验证可付」指实测探针复现了端点公布的 402 付款报价，比单纯上架声明可信，但仍不等于有真实买家——结合今天 Agoreum 与昨日的卖家账本，供给侧目录在稳步变厚，需求侧仍以个位数买家计。单一来源快照，跨日比较只用该来源自己的口径。</p>
+<p class="meta">供给继续变厚，需求证据仍缺席<br>来源：x402 Daily Ep 27 / HIVE402（12-20 快照，单一来源） · 2026-12-21</p>
+<a class="btn ghost" href="https://dev.to/scriptmasterlabs01/x402-daily-ep-27-agents-paid-with-zero-humans-3-settlements-in-2-seconds-47547-verified-payable-3811" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">生态数据</span> 生态盘点快照：117 个资源自报支持 x402，51 个开源</h3>
+<p class="detail">Sato Hub 12 月 20 日更新其 x402 标准页：117 个资源自报支持 x402，其中 51 个开源、39 个在过去 30 天有提交或发布；分类上 API/SDK 24 个、MCP 20 个、数据工具 17 个、支付轨道 13 个、开发工具 10 个、钱包基础设施 9 个、安全工具 7 个。该站明确提醒：声明数来自项目自报材料，是采用的下限、不是用量测量；各追踪器数的东西不同（付款笔数/交易笔数、覆盖链、窗口、过滤规则各异），数字不可并排相加。其自身口径是按链统计 facilitator 每日发送交易数、只作上限。把这条与端点目录、卖家账本放一起看：生态「在建」的证据充足，「在用」的证据仍薄。</p>
+<p class="meta">自报采用数是下限不是用量，跨追踪器数字不可相加<br>来源：Sato Hub（12-20 更新） · 2026-12-21</p>
+<a class="btn ghost" href="https://satohub.ai/standards/x402" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-20</h2><div class="card"><h3><span class="tag">巨头接入</span> 三星钱包代码露出 Bixby 代买：只收 Visa 卡，开关仍关着</h3>
+<p class="detail">据 SammyGuru 12 月 19 日报道，其拆解 Samsung Wallet 7.0.22 代码发现「Agentic Commerce」功能：Bixby 新增动作 viv.spay.WalletAgentPay，把商家名、订单号、商品与总价交给钱包，钱包弹出付款页由用户批准或取消，批准后把付款凭证、默认账单地址与订单号回传 Bixby 完成下单；请求只接受来自 Bixby，代码里还有一个「Wallet Agent Test Store」两杯冷萃的测试订单。绑卡环节只接受 Visa 卡，其他品牌与联名卡会被拒绝——与 Visa 此前把三星列为 Intelligent Commerce 合作伙伴相呼应。关键状态：功能藏在服务器下发的 FEATURE_ENABLE_AI_COMMERCE 开关之后，开关关着时直接返回「AI Commerce feature is disabled」，绑卡界面属于美版钱包代码；上线时间与市场均未知。这是代码证据、不是三星官方发布，性质为开发中/未上线。设计取向值得注意：消费级巨头选择每笔人工审批，而不是无人值守代买。</p>
+<p class="meta">手机厂商入场 Agent 代买，但第一步是人工审批+单卡组织，不是全自动<br>来源：SammyGuru（12-19，代码拆解，单一来源） · 2026-12-20</p>
+<a class="btn ghost" href="https://sammyguru.com/samsung-wallet-agentic-commerce-bixby/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 卖家自曝首周账本：2.4 万次请求、1.04 万次报价，只结算 25 笔</h3>
+<p class="detail">12 月 19 日 x402 卖家 Agent Reader（24 个网页/数据工具，Base 上 USDC 按次收费 $0.005–$0.008，失败不收费）公布 12 月 15–19 日真实数字：外部请求约 24,000 次（自测 15,000 次已剔除），付费路由发出约 10,400 次 HTTP 402 报价，只结算 25 笔，钱包余额约 0.147 USDC。拆开看：约 9,800 次请求是目录与索引的扫站（一个来源连打 8 条以上路由验 402 是否有效），25 笔付款全在这一类；约 260 次来自 92 个「专注调用者」（只试 1–7 条路由、最像真客户），只有 1 笔付款；能溯源的早期付款都是目录探子买一笔测试调用。MCP 漏斗约 1,860 次 initialize、1,250 次 tools/list、23 次付费工具调用，无一付款。其结论很直白：402 报价数不是需求，要数付费成功的 200 与钱包入账；上架几小时就被索引收录不难，难的是有人真买。这是单一小卖家自述、样本小，但与前几期全网拆账同向。</p>
+<p class="meta">供给侧最诚实的一组数：被收录≠被购买，扫站流量冒充不了需求<br>来源：Agent Reader / Stifl Bot（12-19，卖家自述） · 2026-12-20</p>
+<a class="btn ghost" href="https://agent-reader-x402.stifl-x402.workers.dev/blog/honest-numbers-x402-api-first-week" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> Base 24 小时三本账：原始 $1.13M、剔异常 $13,136、真注册 Agent 52 个钱包</h3>
+<p class="detail">Agentic Finance Graph 12 月 20 日 00:15 UTC 快照（较 12 月 18 日一期为新数据）：过去 24 小时 x402 支付 203,162 笔（所有付款方口径）；同一窗口三种读法并排——索引器原始量 $1.13M（含异常值、测试流量与冲榜刷量），剔除异常后 $13,136（仅为原始量的 1.17%），链上实际到达 Coinbase Bazaar 卖家 Base 地址的为 $59,178；给这些卖家付款的 2,479 个钱包里，只有 52 个绑定了 ERC-8004 注册、能确认是已注册 AI Agent。累计口径：x402 累计结算 $44,510,550、215,264,129 笔，平均单笔 $0.21。作者强调三个数都不算错、只是数的东西不同，注册 Agent 是下限（未注册者不计）。与昨日 Circle「累计超 2.1 亿笔」对照看：笔数与原始金额都好看，剔掉噪声后真实付费仍是五位数美元/天的量级。</p>
+<p class="meta">同一条轨道三种口径差近百倍，看 x402 量能必须先问口径<br>来源：Agentic Finance Graph（12-20 00:15 UTC 快照） · 2026-12-20</p>
+<a class="btn ghost" href="https://agenticfinancegraph.com/live-agentic-finance-data-stablecoins-tvl" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Mastercard 官方框架：Agent 能付钱不等于有权付钱</h3>
+<p class="detail">12 月 18 日 Mastercard 官方发布《Securing Agentic Commerce: Identity &amp; Tokenization》（周末 72 小时窗口内）：核心句是「有效的付款凭证不能证明 Agent 有权使用它」——例如用户说「下周买一张去伦敦、低于 $1,000 的机票」，购买必须与目的地、时间、价格上限这条指令绑定。框架把信任拆成身份、意图、控制、受信执行与智能监测五层：验证 Agent 身份、用代币替代真实卡号、强制执行用户设的限额、随行为演变持续监测；并列明四类合规风险（超限额、凭证被用于未授权购买、发卡行分不清 Agent 交易与欺诈、商家收到争议却拿不出用户指令证据）及其财务与声誉成本。落地要素包括注册 Agent 用网络代币交易、Verifiable Intent 把交易与经认证的用户意图和明确同意相连、争议证据事前备好；跨市场互通指向 FIDO 与 EMVCo 等新兴标准。这是治理框架文件、不是新产品上线，未公布时间表与伙伴名单。</p>
+<p class="meta">卡网络把授权证据层写成基础设施，与 x402 免账户路线形成对照<br>来源：Mastercard 官方（12-18） · 2026-12-20</p>
+<a class="btn ghost" href="https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay/insights/agentic-goverance.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 端点目录快照：102,565 个端点，验证可付 47,451 个（较昨日 -422）</h3>
+<p class="detail">Script Master Labs HIVE402 目录 12 月 20 日 00:00 UTC 快照（较昨日一期为实质进展）：付费端点 102,565 个，较 12 月 18 日快照的 101,299 个再增 1,266 个；验证可实际付款 47,451 个，反而较昨日的 47,873 个减少 422 个；运营方 2,467 个，8 条支付轨道。目录与验证可付的缺口扩大到 55,114 个——供给继续膨胀、能真正付通的占比却在往下走，与今天卖家自曝「扫站多、付款少」互为印证。单一来源口径、未经第三方复核，适合看供给侧趋势。</p>
+<p class="meta">端点破十万后验证数首现回落，供给质量问题比数量更值得盯<br>来源：Script Master Labs HIVE402（12-20 00:00 UTC 快照） · 2026-12-20</p>
+<a class="btn ghost" href="https://70933da8.hive402.pages.dev" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-19</h2><div class="card"><h3><span class="tag">巨头接入</span> Stripe 私密预览 Agent 推荐费：购物 Agent 可从商家抽最高 50%</h3>
+<p class="detail">据 PYMNTS 12 月 18 日报道（引 The Information 当日报道），Stripe 正在测试让 AI 购物 Agent 从零售商处收取成交推荐费的功能：基于 Stripe 的共享支付令牌（shared payment tokens，Agent 无需接触购物者卡号即可付款），AI 开发者可设定商家支付的费率，上限为成交价的 50%，费率由 AI 公司与零售商直接谈判；商家须事先选择加入并同意付费，Stripe 按每笔完成支付计算费用、每月单独向商家收费，购物者支付金额不受影响；预览期内退款与争议不冲回已收费用。该功能尚未正式推出、处于私密预览，Stripe 未公布参与商家与开放时间。作为参照，时尚类联盟推荐费通常 5%–10%，部分奢侈品市场超 30%。这意味着机器支付的竞争从「能不能付」进入「谁分多少钱」：Agent 的变现模式被写进支付基础设施，而商家侧 80% 预期要为 Agent 成交付费、却无人能完整追踪 Agent 带来的销售（PYMNTS Intelligence 10 月调研）。</p>
+<p class="meta">Agent 付费从支付通道升级为分成生意，归因与费率谈判成新战场<br>来源：PYMNTS（12-18，引 The Information） · 2026-12-19</p>
+<a class="btn ghost" href="https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 年度拆账：x402+MPP 名义 $19.1M，约 26% 像真实购买、61% 是循环</h3>
+<p class="detail">Pay.news 12 月 18 日拆解 Enterprise Onchain 12 月 10 日《State of Agents 2026》：2026 年 1–11 月，x402（Base/Solana）与 MPP（Tempo）名义支付约 $19.1M，按追溯卖家资金来源的规则划分，约 $5M（26%）看起来像真实购买、$11.6M（61%）在关联钱包间循环、$2.4M 流向买家不足 3 个的卖家。循环占比从前 8 个月的 71% 降到 9–11 月的 32%，但真实购买并未随之增长：除一个匿名卖家外，多数月份仅 $11 万–$54 万、无上升趋势。11 月一个身份未披露的 Base 卖家从 400 多个买家收到 $1.2M，占当月三网真实购买的 88%；剔除它，真实占比从 26% 降到约 21%。卖家侧同样悬殊：11 月 Base 上 11,560 个卖家收到 x402 付款，只有 62 个月收入超 $100，「典型卖家」月收入 2 美分。报告作者强调 26% 是按规则的估计、不是审计结论，且与 TRM Labs「0.6%–7.5% 像 Agent 发起」（2025 年 5 月–2026 年 9 月、筛选后 $25.62M 为分母）时段与分母都不同，不能拼成一个漏斗。</p>
+<p class="meta">与前三期拆账同向：协议跑通了，真实需求仍是小额、集中、无增长趋势<br>来源：Pay.news（12-18，拆解 Enterprise Onchain 12-10 报告） · 2026-12-19</p>
+<a class="btn ghost" href="https://pay.news/en/articles/x402-mpp-2026-1-910" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> Circle 年度回顾：x402 累计超 2.1 亿笔，USDC 占支付价值 99.6%</h3>
+<p class="detail">据 TokenPost 12 月 18 日报道，Circle 2026 年度回顾披露：截至 10 月 25 日，USDC 占 x402 标准下 AI Agent 支付价值的 99.6%；x402 累计交易在 12 月初突破 2.1 亿笔，接近 2025 年底约 1.11 亿笔的两倍。回顾同时给出 Circle 自身规模：2026 年前 11 个月 USDC 铸造与赎回超 $7,400 亿，链上累计交易量 12 月中旬超 $115 万亿；Circle Payments Network 从 2 月 55 家金融机构扩到 9 月底 205 家，年化支付量从 2 月 $57 亿升到 10 月 30 日超 $580 亿。注意 2.1 亿笔是累计笔数口径，与上一条的金额拆账并不矛盾：笔数翻倍主要由小额与循环交易驱动，USDC 在 x402 价值中的近乎独占则说明这条赛道的结算资产已经定型，竞争发生在通道与分成层、不在币种层。</p>
+<p class="meta">结算资产定型：USDC 独占 x402 价值，笔数增长不等于真实需求增长<br>来源：TokenPost（12-18，转述 Circle 年度回顾） · 2026-12-19</p>
+<a class="btn ghost" href="https://www.tokenpost.com/news/technology/78278" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 端点目录快照：101,299 个付费端点，验证可付 47,873 个（单日 +1,230）</h3>
+<p class="detail">Script Master Labs 12 月 18 日 08:00 UTC 快照（较昨日一期为实质进展）：x402 付费端点目录 101,299 个，单日 +1,469，首次突破十万；验证可实际付款 47,873 个，单日 +1,230；运营方 2,453 个，8 条支付轨道。目录与验证可付之间的缺口 53,426 个，仍在扩大。单一来源口径、未经第三方复核，适合看供给侧趋势。把今天三组数字并排看最清楚：端点十万、累计交易 2.1 亿笔、真实购买金额占比约四分之一——供给与笔数都在膨胀，真实付费需求仍是整个生态最薄的一层。</p>
+<p class="meta">供给破十万端点，验证缺口同步扩大，需求侧仍是短板<br>来源：Script Master Labs（12-18） · 2026-12-19</p>
+<a class="btn ghost" href="https://dev.to/scriptmasterlabs01/x402-daily-ep-25-x402-goes-mainnet-on-sui-101299-endpoints-3k07" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-18</h2><div class="card"><h3><span class="tag">市场数据</span> Base 24 小时数据：208,325 笔 x402 式支付，仅 73 个钱包是已注册 Agent</h3>
+<p class="detail">Agentic Finance Graph 12 月 18 日 00:17 UTC 更新的链上统计：截至 12 月 17 日 23:52 UTC 的 24 小时，Base 上 USDC 出现 208,325 笔以 x402 方式签名（EIP-3009、付款方签名他人提交）的支付，随机抽样 3,669 笔中 89.0% 由已知 x402 facilitator 发送；付款钱包共 8,317 个，其中属于已注册 AI Agent 的只有 73 个。注意这批支付金额合计 $2,383,904，但抽样中已知 facilitator 只承载金额的 0.4%——大额转账多是借同种签名做别的事，不能读成 x402 交易额。Coinbase x402 目录中 835 个卖家在 Base 收到钱，合计 $98,037；Solana 同期 1,815 笔、$77,602。作者强调：签名的是程序，不等于 AI Agent 在付款；未收录 facilitator 的支付不在内，标记量是下限。</p>
+<p class="meta">与前两期拆账互证：笔数热闹、金额小、真 Agent 占比极低<br>来源：Agentic Finance Graph（12-18 更新） · 2026-12-18</p>
+<a class="btn ghost" href="https://agenticfinancegraph.com/how-many-x402-payments-per-day" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Visa Agentic Ready 扩到 CEMEA：50 多个验收参与方加入测试</h3>
+<p class="detail">12 月 17 日 Visa 宣布把 Agentic Ready 计划扩到中东欧、中东和非洲（CEMEA）的验收生态，属 Visa Intelligent Commerce 的一部分：商户、支付服务商与收单机构加入共同框架，测试可信 Agent 发起的交易如何被识别、认证与处理。这一阶段以 50 多个区域验收参与方启动，全球伙伴包括 Adyen、Checkout.com、Fiserv、Global Payments、PayPal、Revolut 与 Stripe，区域名单含 Al Rajhi、QNB、Network International、Tap Payments 等；更多机构预计 2027 年内加入。这是继 11 月全球验收扩围（140 多个参与方、175 多家发卡行）后的区域落地，性质是准备与测试框架，不是已大规模上线的 Agent 结账量，Visa 未披露交易数据。</p>
+<p class="meta">卡网络路线继续扩围：先把验收侧准备好，再谈 Agent 交易量<br>来源：Visa 中东新闻室（12-17） · 2026-12-18</p>
+<a class="btn ghost" href="https://km.visamiddleeast.com/en_KM/about-visa/newsroom/press-releases/visa-agentic-ready-acceptance-cemea.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Wio Bank 联手 Mastercard：目标 2027 年一季度成阿联酋首家 Agent 就绪银行</h3>
+<p class="detail">12 月 17 日 Mastercard 与阿联酋 Wio Bank 宣布合作，目标是让 Wio 成为该国首家提供全面 Agent 商务能力的银行，集成开发进行中、计划 2027 年一季度末上线，尚未落地。规划能力包括：App 内开启 Payment Passkeys 并对含 Agent 发起的结账做生物识别认证、Agentic Controls（持卡人选择哪些 Agent 可代买、买什么、花多少）、带消费控制的一次性代币化虚拟卡，以及 Mastercard Verifiable Intent 与 Consumer Clarity——银行可拿到订单号之外的订单详情，核对持卡人到底授权 Agent 买了什么。Wio 持卡人此前已可建虚拟卡并设电商与 Agent 交易限额，2026 年初已自动加入 Mastercard 凭证目录并备好 Agent 代币。</p>
+<p class="meta">授权证据层进银行 App：谁授权、买什么、花多少要能事后核对<br>来源：Mastercard EEMEA 新闻室（12-17） · 2026-12-18</p>
+<a class="btn ghost" href="https://mastercardcontentexchange.com/news/eemea/en/newsroom/press-releases/en/2026/december/wio-to-stay-at-the-forefront-of-agentic-commerce-becoming-the-first-fully-agentic-commerce-ready-bank-in-the-uae/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 端点目录快照更新：99,830 个付费端点，验证可付 46,643 个（单日 +990）</h3>
+<p class="detail">Script Master Labs 12 月 17 日 08:10 UTC 快照（较昨日一期为实质进展）：x402 付费端点目录 99,830 个，单日 +1,223；验证可实际付款 46,643 个，单日 +990；运营方 2,451 个，8 条支付轨道（Base USDC/EURC、Arc USDC、BNB Chain USDC、Solana USDC、XRPL、Xahau、MultiversX）。目录与验证可付之间的缺口扩大到 53,187 个——供给增长仍快于可付验证。单一来源口径、未经第三方复核，适合看供给侧趋势，不适合当需求证据；与今日 Base 数据对照，端点近十万、真 Agent 付款钱包两位数，冷热差距是当前生态最真实的写照。</p>
+<p class="meta">供给膨胀未停，验证缺口同步扩大，需求侧仍是短板<br>来源：Script Master Labs（12-17） · 2026-12-18</p>
+<a class="btn ghost" href="https://scriptmasterlabs.com/402-daily" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-17</h2><div class="card"><h3><span class="tag">市场数据</span> C Research 拆账：x402 两周 370 万笔，剔除竞赛与循环只剩 $58,207</h3>
+<p class="detail">12 月 16 日 C Research 发布逐笔统计：12 月 2–15 日 Base 上 x402 共 3,704,473 笔、$737,857，中位数仅 1.85 美分。做积分竞赛的 AX1 一家收走 55.3% 的笔数；一个付款方的资金循环占金额 50.0%（$368,760，12 月 8 日起停止）；另有两笔各 $100,000 用途不明。按五条规则剔除自付、竞赛、循环、少买家收款方与返款对子后，剩 830,077 笔、$58,207（金额的 7.9%，约 $4,158/天）。78.8% 的付款方只付过一个收款方。研究同时强调：剩余部分也含真人程序与卖家自测，不能读成 AI 真实需求占比。</p>
+<p class="meta">与昨日 DefiLlama 口径互证：量能大头是激励与循环，真实付费需求仍小<br>来源：C Research（12-16） · 2026-12-17</p>
+<a class="btn ghost" href="https://cresearch.jp/en/research/world-003-x402-payments-2026-12" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Prava 接入 Mastercard Agent Pay：每笔 Agent 购买绑定可验证意图记录</h3>
+<p class="detail">12 月 15 日 Prava 宣布接入 Mastercard Agent Pay，先在美国向合格客户开放（受发卡行参与与网络可用性限制，后续扩亚太）。AI 购物、出行、礼宾类应用可通过其 API/SDK 让 Agent 代用户完成 Mastercard 付款：代币化凭证不暴露真实卡号，用户逐笔批准或预设商家/金额/频次/期限限额，Verifiable Intent 生成防篡改记录，把用户身份、指令与最终购买绑定。公告未披露发卡行、商家名单与交易量，属厂商自述、未经独立评估。</p>
+<p class="meta">卡网络路线补上授权证据层，与 x402 的免账户路线形成对照<br>来源：Prava 官方（12-15） · 2026-12-17</p>
+<a class="btn ghost" href="https://www.prava.space/blog/prava-integrates-mastercard-agent-pay" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 付费端点目录快照：98,607 个 x402 端点，45,653 个验证可付</h3>
+<p class="detail">据 Script Master Labs 12 月 16 日的 x402 Daily 目录快照（07:10 UTC）：全网收录 98,607 个付费端点，其中 45,653 个验证可实际付款，2,444 个运营方、8 条支付轨道，验证数较 12 月 15 日 +188。端点供给增长快于真实付费需求（见今日头条拆账），目录数字是单一来源口径、未经第三方复核，适合看供给侧趋势、不适合当需求证据。</p>
+<p class="meta">供给侧膨胀、需求侧待证，端点数与交易量要分开看<br>来源：Script Master Labs（12-16） · 2026-12-17</p>
+<a class="btn ghost" href="https://scriptmasterlabs.com/402-daily" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-16</h2><div class="card"><h3><span class="tag">市场数据</span> 交易量降温：近 30 天 $4.2M，前 30 天 $17.5M</h3>
+<p class="detail">DefiLlama 统计至 12 月 15 日：x402 近 30 天支付量 $4.2M，远低于此前 30 天的 $17.5M；Base 占 67.7%（$2.8M），Arc 24.1%，Solana 7.7%。自 2025 年 5 月以来累计结算 $55.7M，最忙一周是 11 月 2 日当周的 $11.2M。热度退潮后，真实需求成色是接下来要盯的。</p>
+<p class="meta">量能回落明显，Base 一家独大格局未变<br>来源：Castle Labs 研究（数据至 12-15） · 2026-12-16</p>
+<a class="btn ghost" href="https://castlelabs.io/research/topics/ai" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> AWS AgentCore 支付：Agent 用 USDC 在 Base 上买 API/MCP 服务</h3>
+<p class="detail">AWS Bedrock AgentCore 支付基于 x402 + Coinbase 钱包基础设施，开发者可设支付钱包与消费限额，让 Agent 自主购买付费 API、MCP 服务器与在线内容；AgentCore Gateway 已连接 Coinbase x402 Bazaar（10,000+ 按次付费端点）。该服务 5 月预览、8 月 GA，Coinbase 称 x402 累计处理超 1 亿笔支付、99% 以上为 USDC。</p>
+<p class="meta">云巨头把 x402 做成 Agent 标准能力<br>来源：Base Daily News（12-11） · 2026-12-16</p>
+<a class="btn ghost" href="https://basedaily.news/article/base/aws-enables-ai-agents-make-usdc-payments-base-through" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Stripe 推出 Agent 捐赠与稳定币结算，机器支付双线布局</h3>
+<p class="detail">12 月 15 日 Stripe 宣布面向非营利组织的新功能：捐赠者可通过 AI Agent 捐款、覆盖手续费、稳定币结算与自动税务披露。Stripe 同时支持 x402（Base 上 USDC）并与 Tempo 推 Machine Payments Protocol，卡支付与稳定币两条 Agent 付费路线都在押。</p>
+<p class="meta">支付巨头不站队，x402 与自有协议并行<br>来源：SaaS Week 2026-51（12-16） · 2026-12-16</p>
+<a class="btn ghost" href="https://saassoftware.org/news/week/2026-51/" target="_blank" rel="noopener">直达链接 →</a></div>
+<p><a class="btn ghost" href="../">← 回首页</a></p>
+<footer>联系：<a href="mailto:support@dafaworks.com">support@dafaworks.com</a><br>
+X：<a href="https://x.com/tudou9519">@tudou9519</a><br>© 2026 Dafa Works</footer></main></body></html>

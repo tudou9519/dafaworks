@@ -167,7 +167,9 @@ def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
 <a class="btn ghost" href="{html.escape(it['url'])}" target="_blank" rel="noopener">直达链接 →</a></div>""")
         if rows:
             blocks.append(f"<h2>{issue['date']}</h2>" + ''.join(rows))
-    return head(title, desc) + f"""
+    return head(title, desc).replace('<meta name="viewport"',
+        '<meta name="robots" content="noindex">\n<meta name="viewport"') + f"""
+<script>if(localStorage.getItem('dafaworks-unlocked')!=='1'){{location.replace('../');}}</script>
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>{html.escape(title)}</h1>
 <p class="sub">{intro}</p>
@@ -194,7 +196,5 @@ open(os.path.join(BASE, 'packs', 'free-ai.html'), 'w').write(free_ai)
 open(os.path.join(BASE, 'packs', 'x402-cases.html'), 'w').write(x402_cases)
 open(os.path.join(BASE, 'sitemap.xml'), 'w').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    '<url><loc>https://dafaworks.com/</loc></url>'
-    '<url><loc>https://dafaworks.com/packs/free-ai.html</loc></url>'
-    '<url><loc>https://dafaworks.com/packs/x402-cases.html</loc></url></urlset>\n')
+    '<url><loc>https://dafaworks.com/</loc></url></urlset>\n')
 print(f'index + packs 生成：free-ai {n1} 条，x402-cases {n2} 条，两刊共 {total_issues} 期 {total_items} 条，最新 {today}')

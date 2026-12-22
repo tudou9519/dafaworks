@@ -21,6 +21,8 @@ dafa, x402 = dafa_issues[-1], x402_issues[-1]
 total_issues = len(dafa_issues) + len(x402_issues)
 total_items = sum(len(i['items']) for i in dafa_issues + x402_issues)
 today = dafa['date']
+_cutoff=(datetime.date.fromisoformat(today)-datetime.timedelta(days=6)).isoformat()
+free_items=sum(len(i['items']) for i in dafa_issues if i['date']>=_cutoff)
 
 CSS = """
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#fbfaf8;color:#1a1d21}
@@ -86,8 +88,8 @@ input[type=text]{{width:100%;padding:13px 16px;border:1px solid #e6c9b8;border-r
 <div class="winbody">
 <div>
 <div class="brand">DAFA WORKS</div>
-<h1 style="font-size:30px">本周还能领的 AI 免费额度清单</h1>
-<p class="sub">近 7 天 {total_items} 条已核实条目里筛出的免费额度与限免，附截止时间和领取直达链接。完成下面两步，清单免费打开。进度只存在你自己的设备上。</p>
+<h1 style="font-size:30px">近 7 天 AI 免费额度清单</h1>
+<p class="sub">近 7 天 {free_items} 条已核实条目汇总的免费额度与限免，附截止时间和领取直达链接（含已收窗条目，领前看每条日期与截止时间）。完成下面两步，清单免费打开。进度只存在你自己的设备上。</p>
 
 <div class="steprow"><h3><span class="stepnum">1</span>粘贴把你带到这里的帖子链接</h3>
 <p>复制 @tudou9519 在 X 上发布的帖子链接粘贴到下面。其他账号的帖子不算。</p>
@@ -102,7 +104,7 @@ input[type=text]{{width:100%;padding:13px 16px;border:1px solid #e6c9b8;border-r
 <div class="inside"><div class="folder">📁</div><h3>里面有什么</h3>
 <div class="bar"><i id="barfill"></i></div>
 <p class="meta" id="progress">已完成 0 / 2 步</p>
-<ul><li>🧡 本周还能领的 AI 免费额度清单</li>
+<ul><li>🧡 近 7 天 AI 免费额度清单</li>
 <li>🧡 x402 真实结算与巨头动态案例库</li>
 <li>🧡 今日两刊完整一期入口</li></ul>
 <button class="btn" id="unlockbtn" disabled onclick="unlock()">🔒 完成两步后解锁</button>
@@ -111,8 +113,8 @@ input[type=text]{{width:100%;padding:13px 16px;border:1px solid #e6c9b8;border-r
 
 <div id="content">
 <h2>免费资料包</h2>
-<div class="card"><h3>📁 本周还能领的 AI 免费额度清单</h3>
-<p>从 dafa 日报近 7 天存档汇总，按日期倒序，附领取直达链接与避坑提醒。每天随日报刷新。</p>
+<div class="card"><h3>📁 近 7 天 AI 免费额度清单</h3>
+<p>从 dafa 日报近 7 天存档汇总，按日期倒序，附领取直达链接与避坑提醒，含已收窗条目、领前看日期截止。每天随日报刷新。</p>
 <a class="btn" href="packs/free-ai.html">打开清单 →</a></div>
 <div class="card"><h3>📁 x402 真实结算与巨头动态案例库</h3>
 <p>生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
@@ -179,9 +181,9 @@ def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
 {FOOTER}</main></body></html>""", count
 
 free_ai, n1 = pack_page(
-    '本周还能领的 AI 免费额度清单',
+    '近 7 天 AI 免费额度清单',
     '近 7 天 AI 免费额度、限免窗口与新户赠额清单，附直达链接，每天刷新。',
-    '从 dafa · AI 免费资讯日报近 7 天存档汇总。每天上午随日报刷新，过期条目自动滚出。',
+    '从 dafa · AI 免费资讯日报近 7 天存档汇总，含已收窗条目，每条看日期与截止时间。每天上午随日报刷新。',
     dafa_issues, days=7)
 
 x402_cases, n2 = pack_page(

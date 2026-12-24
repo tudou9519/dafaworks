@@ -27,8 +27,17 @@ footer a{color:#1a1d21}
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>x402 真实结算与巨头动态案例库</h1>
 <p class="sub">从 x402 · Agent 付费协议日报存档汇总，只收真实结算、市场数据、巨头接入与生态数据四类硬信号。</p>
-<p class="sub">共 30 条，更新于 2026-12-23。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
-<h2>2026-12-23</h2><div class="card"><h3><span class="tag">巨头接入</span> Checkout.com 为 WhatsApp 助手 Twin 供付款：每笔批准发一张一次性凭证</h3>
+<p class="sub">共 33 条，更新于 2026-12-23。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
+<h2>2026-12-24</h2><div class="card"><h3><span class="tag">巨头接入</span> 银联 APOP 进入产业共建：智能体金融级身份与意图存证成六大服务</h3>
+<p class="detail">中国银联 12 月 21 日宣布开放平台上线「智能体支付业务专区」，启动智能体支付开放合作计划，标志其智能体支付开放协议框架 APOP 从标准制定与单点验证进入商业落地与产业共建（本刊此前未收，今日补记）。六项核心服务：智能体金融级身份管理（认出是哪个智能体、由谁负责）、商业网关互联、可信商业资源发现、意图存证（用户交易意图全链条可回溯）、用户授权（额度/商户/时限写进凭证、超范围实时拦截）、支付网络升级（发卡机构看得见、管得住）。APOP 于今年 4 月 2 日发布并完成 5 笔生产系统验证交易。产业报道称专区同时展示八项产品与服务，含 AI付、手机PAY-AI版、微额付与智能银行账户。这是卡网络亲自下场做 Agent 身份与授权底座，与 AP2 的意图授权、Visa 的 Trusted Agent Protocol 同向；具体接入规模与交易量官方未公布，不能把专区上线读成量产。</p>
+<p class="meta">中国卡网络把 Agent 身份、意图存证与授权做成开放基础设施<br>来源：中国银联 12-21 官方发布，产业媒体 12-23 报道 · 2026-12-24</p>
+<a class="btn ghost" href="https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221155542.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">巨头接入</span> Stripe Vault 状态澄清：存卡已开放，agentic token 仍是私有预览</h3>
+<p class="detail">本刊 12 月 21 日报道 Stripe 官方推出 Vault。12 月 22 日 Stripe 产品人员宣布 rollout、12 月 23 日覆盖报道读其文档并实测沙盒后，状态边界更清楚了：Vault 存卡（Stripe 处理的交易）已开放，是多数商家今天能用的部分；Agent 用的 agentic token 加单次密码图仍是私有预览，不经 Stripe 处理的存卡同样是预览，转发凭证给第三方处理商需要专属客户团队。12 月 23 日的沙盒测试能存卡扣款，但 agent-token 与转发调用被临时密钥拒绝，正是私有预览的样子。细节上，一次批准可覆盖多笔购买（如批 50 美元、先预留 20 美元、剩 30 美元），但撤销批准只停发新码、已发出的码不召回——把撤销当成凭证失效会有安全漏洞。Vault 价格未公布。结论不变但要降温：Vault 形状对了，Agent 真正能用还要等 agentic token 走出预览。</p>
+<p class="meta">对 12-21 条目的状态更新：别把 Vault 上线读成 Agent 已能付款<br>来源：DEV Community 12-23 汇总 Stripe 文档与沙盒实测 · 2026-12-24</p>
+<a class="btn ghost" href="https://dev.to/paullovelace/stripe-vault-is-live-ai-agents-pay-with-agentic-tokens-and-single-use-codes-not-your-card-58m8" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 端点目录快照：验证可付 50,314 个，单日 +1,660、运营者 -5</h3>
+<p class="detail">HIVE402 目录 12 月 23 日快照：50,314 个端点验证可付、1,982 个运营者、8 条支付轨道；据该来源与 12 月 22 日（48,654 / 1,987）相比，验证可付单日 +1,660、运营者反而 -5。八条轨道为 Base USDC、Base EURC、Arc USDC、BNB Chain USDC、Solana USDC、XRPL 的 XRP/RLUSD、Xahau XAH 与 MultiversX。「验证可付」指实测探针复现了端点公布的 402 付款报价，比单纯上架声明可信，但结合今天 Younanix 的付费实测与 A2A 普查，供给目录变厚不等于买家变多，更不等于付了能拿到货。单一来源快照，跨日比较只用该来源自己的口径。</p>
+<p class="meta">供给继续变厚，需求与交付证据仍是短板<br>来源：x402 Daily Ep 30 / HIVE402（12-23 快照，单一来源） · 2026-12-24</p>
+<a class="btn ghost" href="https://dev.to/scriptmasterlabs01/x402-daily-ep-30-x402-lands-on-cardano-agents-can-pay-in-ada-50314-verified-payable-on-hive402-4ecb" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-23</h2><div class="card"><h3><span class="tag">巨头接入</span> Checkout.com 为 WhatsApp 助手 Twin 供付款：每笔批准发一张一次性凭证</h3>
 <p class="detail">Checkout.com 12 月 22 日宣布为欧洲个人 AI 助手 Twin 提供付款与 agentic 凭证。Twin 是法国团队做的 WhatsApp 免费助手，仍为邀请制，公司自述注册量每天增长约 10%；用户可在对话里让它跨零售商比价、组篮，下单前每笔都要用户批准。关键设计在凭证：Agent 永远不接触真实卡号，用户每批准一笔，Checkout.com 就发一张单独的一次性凭证供 Agent 付款，范围过期或被撤销后即失效；商家收到的仍是自己熟悉的付款方式，无需改造。Checkout.com 称这是其开放、模块化 agentic commerce 路线的一部分，要支持跨平台与跨协议的 Agent 付款。风险面也要看：据报道 Meta 已在 12 月初给 Twin 30 天通知，要求其通用助手自 2027 年 1 月 4 日起在全球多数地区停止运行于 WhatsApp Business 接口，欧洲经济区等地因监管原因除外——入口在平台手里，是这类助手最脆弱的一环。</p>
 <p class="meta">一次性凭证成为卡轨道 Agent 付款的共识设计，但入口受制于平台<br>来源：Checkout.com 12-22 官方宣布 · 2026-12-23</p>
 <a class="btn ghost" href="https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">市场数据</span> 日本 AI 专用预付卡两周账本：数百笔付款，五处卡点全在商家侧</h3>

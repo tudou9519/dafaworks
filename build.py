@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成 dafaworks.com 引流首页与资料包页。
+"""生成 dafaworks.com 首页与资料包页（2026-12-25 宝儿定：恢复不需要推特的原样，无解锁门）。
 
 内容源：同级目录 dafa-site / x402-site 的 issues/*.json（两刊每日任务维护）。
 用法：python3 build.py   （在 dafaworks-site 目录下运行，生成后 git add/commit/push 发布）
@@ -60,94 +60,35 @@ def top_items(issue, n=3):
         f'<li><span class="tag">{html.escape(it["tag"])}</span> {html.escape(it["name"])}</li>'
         for it in issue['items'][:n])
 
-index = head('Dafa Works — 免费 AI 情报与 Agent 支付日报',
-             '每天更新的 AI 免费资讯与 Agent 付费协议资讯。完成两步免费解锁资料包：粘贴帖子链接 + 关注 X。') + f"""
-<style>
-body{{background:linear-gradient(135deg,#fdf3ec,#fbfaf8 55%,#eef4fb)}}
-.win{{background:#fff;border:1px solid #f0ddd2;border-radius:22px;box-shadow:0 18px 50px rgba(179,84,30,.13);overflow:hidden;margin-top:10px}}
-.winbar{{display:flex;align-items:center;gap:8px;padding:13px 18px;border-bottom:1px solid #f6e7dd;color:#5c6470;font-size:14px}}
-.dot{{width:12px;height:12px;border-radius:50%}}
-.winbody{{display:grid;grid-template-columns:1.25fr .85fr;gap:34px;padding:36px}}
-@media(max-width:680px){{.winbody{{grid-template-columns:1fr;padding:24px}}}}
-.stepnum{{display:inline-flex;width:26px;height:26px;border:1px solid #e6c9b8;border-radius:50%;align-items:center;justify-content:center;color:#b3541e;font-size:13px;margin-right:10px;vertical-align:middle}}
-.steprow{{border-top:1px solid #f6e7dd;padding:22px 0 4px;margin-top:22px}}
-.steprow h3{{margin:0 0 8px;font-size:18px}}.steprow p{{color:#5c6470;line-height:1.7;margin:0 0 14px 36px}}
-.steprow .in{{margin-left:36px}}
-input[type=text]{{width:100%;padding:13px 16px;border:1px solid #e6c9b8;border-radius:12px;font-size:15px;background:#fffaf6}}
-.inside{{background:#fdf3ec;border:1px solid #f0ddd2;border-radius:18px;padding:26px;text-align:center;height:fit-content}}
-.inside .folder{{font-size:52px}}.inside h3{{margin:8px 0}}
-.bar{{height:8px;background:#f3ddcf;border-radius:99px;overflow:hidden;margin:16px 0}}
-.bar i{{display:block;height:100%;width:0;background:#b3541e;border-radius:99px;transition:width .3s}}
-.inside ul{{text-align:left;line-height:2;list-style:none;padding:0;margin:10px 0 20px}}
-.inside .btn{{width:100%;padding:14px;font-size:16px;border-radius:99px}}
-#content{{display:none}}
-</style>
-<div class="win">
-<div class="winbar"><span class="dot" style="background:#f2a7bb"></span><span class="dot" style="background:#c9a7eb"></span><span class="dot" style="background:#8fd6c2"></span>
-<span style="flex:1;text-align:center">免费资料包 · Dafa Works</span></div>
-<div class="winbody">
-<div>
-<div class="brand">DAFA WORKS</div>
-<h1 style="font-size:30px">近 7 天 AI 免费额度清单</h1>
-<p class="sub">近 7 天 {free_items} 条已核实条目汇总的免费额度与限免，附截止时间和领取直达链接（含已收窗条目，领前看每条日期与截止时间）。完成下面两步，清单免费打开。进度只存在你自己的设备上。</p>
+index = head('Dafa Works — 每天一份能用的免费信息',
+             'Dafa Works：每天更新的 AI 免费资讯与 Agent 付费协议资讯，只收最新、最热、能直接用的。') + f"""
+  <div class="brand">DAFA WORKS</div>
+  <h1>每天一份能用的免费信息</h1>
+  <p class="sub">不凑数、不炒冷饭。每天只收最新、最热、能直接领能直接用的，标清类型、限制、来源和直达链接。</p>
 
-<div class="steprow"><h3><span class="stepnum">1</span>粘贴把你带到这里的帖子链接</h3>
-<p>复制 @tudou9519 在 X 上发布的帖子链接粘贴到下面。其他账号的帖子不算。</p>
-<div class="in"><input type="text" id="postlink" placeholder="https://x.com/tudou9519/status/..." oninput="check()"></div></div>
+  <a class="card" href="https://dafa.loc.cc/" style="display:block;text-decoration:none;color:inherit">
+    <h2 style="margin:0 0 6px;font-size:19px">dafa · AI 免费资讯日报</h2>
+    <p>免费额度、开源权重、新人礼包——今天能领的 AI 免费资源，每天一期。今日：{html.escape(dafa['title'])}</p>
+    <span style="color:#b3541e;font-size:14px;font-weight:600">看今天这一期 →</span>
+  </a>
 
-<div class="steprow"><h3><span class="stepnum">2</span>关注我的 X</h3>
-<p>关注 @tudou9519，每天的免费窗口先在 X 上提醒，新清单也在那里首发。</p>
-<div class="in"><a class="btn ghost" href="https://x.com/tudou9519" target="_blank" rel="noopener">在 X 上关注 ↗</a>
-<p style="margin:14px 0 0"><label style="color:#5c6470"><input type="checkbox" id="followed" disabled onchange="check()"> 我已关注 @tudou9519</label></p></div></div>
-</div>
+  <a class="card" href="https://x402.loc.cc/" style="display:block;text-decoration:none;color:inherit">
+    <h2 style="margin:0 0 6px;font-size:19px">x402 · Agent 付费协议日报</h2>
+    <p>智能体怎么付钱、谁在铺管道、真实付费到了哪一步，每天一期。今日：{html.escape(x402['title'])}</p>
+    <span style="color:#b3541e;font-size:14px;font-weight:600">看今天这一期 →</span>
+  </a>
 
-<div class="inside"><div class="folder">📁</div><h3>里面有什么</h3>
-<div class="bar"><i id="barfill"></i></div>
-<p class="meta" id="progress">已完成 0 / 2 步</p>
-<ul><li>🧡 近 7 天 AI 免费额度清单</li>
-<li>🧡 x402 真实结算与巨头动态案例库</li>
-<li>🧡 今日两刊完整一期入口</li></ul>
-<button class="btn" id="unlockbtn" disabled onclick="unlock()">🔒 完成两步后解锁</button>
-</div>
-</div></div>
+  <a class="card" href="packs/free-ai.html" style="display:block;text-decoration:none;color:inherit">
+    <h2 style="margin:0 0 6px;font-size:19px">近 7 天 AI 免费额度清单</h2>
+    <p>近 7 天 {free_items} 条免费额度与限免汇总，附截止时间和领取直达链接（含已收窗条目，领前看每条日期）。每天随日报刷新。</p>
+    <span style="color:#b3541e;font-size:14px;font-weight:600">打开清单 →</span>
+  </a>
 
-<div id="content">
-<h2>免费资料包</h2>
-<div class="card"><h3>📁 近 7 天 AI 免费额度清单</h3>
-<p>从 dafa 日报近 7 天存档汇总，按日期倒序，附领取直达链接与避坑提醒，含已收窗条目、领前看日期截止。每天随日报刷新。</p>
-<a class="btn" href="packs/free-ai.html">打开清单 →</a></div>
-<div class="card"><h3>📁 x402 真实结算与巨头动态案例库</h3>
-<p>生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
-<a class="btn" href="packs/x402-cases.html">打开案例库 →</a></div>
-<h2>今日两刊（{today[5:]}）</h2>
-<div class="card"><h3>dafa · {html.escape(dafa['title'])}</h3><ul>{top_items(dafa)}</ul>
-<a class="btn ghost" href="https://dafa.loc.cc/">看完整一期 →</a></div>
-<div class="card"><h3>x402 · {html.escape(x402['title'])}</h3><ul>{top_items(x402)}</ul>
-<a class="btn ghost" href="https://x402.loc.cc/">看完整一期 →</a></div>
-</div>
-
-<script>
-function step1(){{var v=document.getElementById('postlink').value.trim();
-  return /x\.com\/tudou9519\/status\/\d+/.test(v);}}
-function check(){{
-  var s1=step1(), box=document.getElementById('followed');
-  box.disabled=!s1; if(!s1) box.checked=false;
-  var done=(s1?1:0)+(box.checked?1:0);
-  document.getElementById('progress').textContent='已完成 '+done+' / 2 步';
-  document.getElementById('barfill').style.width=(done*50)+'%';
-  var btn=document.getElementById('unlockbtn');
-  btn.disabled=done<2;
-  btn.textContent=done<2?'🔒 完成两步后解锁':'解锁资料包 →';
-}}
-function unlock(){{
-  localStorage.setItem('dafaworks-unlocked','1');
-  document.getElementById('content').style.display='block';
-  document.getElementById('content').scrollIntoView({{behavior:'smooth'}});
-}}
-if(localStorage.getItem('dafaworks-unlocked')==='1'){{
-  document.getElementById('content').style.display='block';
-}}
-</script>
+  <a class="card" href="packs/x402-cases.html" style="display:block;text-decoration:none;color:inherit">
+    <h2 style="margin:0 0 6px;font-size:19px">x402 真实结算与巨头动态案例库</h2>
+    <p>生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
+    <span style="color:#b3541e;font-size:14px;font-weight:600">打开案例库 →</span>
+  </a>
 {FOOTER}</main></body></html>"""
 
 def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
@@ -169,9 +110,7 @@ def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
 <a class="btn ghost" href="{html.escape(it['url'])}" target="_blank" rel="noopener">直达链接 →</a></div>""")
         if rows:
             blocks.append(f"<h2>{issue['date']}</h2>" + ''.join(rows))
-    return head(title, desc).replace('<meta name="viewport"',
-        '<meta name="robots" content="noindex">\n<meta name="viewport"') + f"""
-<script>if(localStorage.getItem('dafaworks-unlocked')!=='1'){{location.replace('../');}}</script>
+    return head(title, desc) + f"""
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>{html.escape(title)}</h1>
 <p class="sub">{intro}</p>
@@ -198,5 +137,7 @@ open(os.path.join(BASE, 'packs', 'free-ai.html'), 'w').write(free_ai)
 open(os.path.join(BASE, 'packs', 'x402-cases.html'), 'w').write(x402_cases)
 open(os.path.join(BASE, 'sitemap.xml'), 'w').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    '<url><loc>https://dafaworks.com/</loc></url></urlset>\n')
+    '<url><loc>https://dafaworks.com/</loc></url>'
+    '<url><loc>https://dafaworks.com/packs/free-ai.html</loc></url>'
+    '<url><loc>https://dafaworks.com/packs/x402-cases.html</loc></url></urlset>\n')
 print(f'index + packs 生成：free-ai {n1} 条，x402-cases {n2} 条，两刊共 {total_issues} 期 {total_items} 条，最新 {today}')

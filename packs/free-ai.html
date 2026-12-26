@@ -25,8 +25,38 @@ footer a{color:#1a1d21}
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>近 7 天 AI 免费额度清单</h1>
 <p class="sub">从 dafa · AI 免费资讯日报近 7 天存档汇总，含已收窗条目，每条看日期与截止时间。每天上午随日报刷新。</p>
-<p class="sub">共 74 条，更新于 2026-12-25。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
-<h2>2026-12-25</h2><div class="card"><h3><span class="tag">开源权重+限时活动</span> 腾讯混元 Hy4.1 flash 正式发布并开源：WorkBuddy 限免至 2027 年 1 月 31 日，OpenCode 也限时免费</h3>
+<p class="sub">共 73 条，更新于 2026-12-26。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
+<h2>2026-12-26</h2><div class="card"><h3><span class="tag">开源权重</span> 蚂蚁 Ling-3.3-flash MIT 开源：560B 总参/25B 激活、1M 上下文，权重免费但要 8 张大显卡</h3>
+<p class="detail">蚂蚁集团 inclusionAI 12 月 24 日在 Hugging Face 建仓、25 日模型卡定稿，正式开源 Ling-3.3-flash：原生多模态 MoE，560B 总参数、每 Token 激活 25B，文本/图片/视频输入，1M 上下文。官方称 Artificial Analysis 智能指数 41 分（上一代 30 分）、Terminal-Bench-Science 从 19.1% 升到 39.0%——均为厂商口径，无独立复现。许可证是 MIT，无营收门槛、商用干净，这是它比同周几家旗舰更利落的地方。但免费的是权重不是推理：FP8 权重约 567GB，官方配方要 8×H200/B200 或 4×GB300，暂无公开免费 API，普通人等第三方上线再用。</p>
+<p class="meta">权重免费下载，MIT 协议；约 567GB，需 8 张大显卡自部署，无免费 API<br>来源：inclusionAI 官方模型卡（Hugging Face）12-25，多家媒体同日核对 · 2026-12-26</p>
+<a class="btn ghost" href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> WorkBuddy 国际版 Kimi K3.2 Flash 零积分限免今天最后一天：国内版不参加（第 9 期后续）</h3>
+<p class="detail">本刊第 9 期报过的限免进入最后一天：WorkBuddy 国际版 12 月 23–26 日把 Kimi K3.2 Flash 设为零积分使用，客户端模型选择器切过去跑任务不扣 credits；该模型 1M 上下文、原生图片/视频输入。12 月 24–25 日多家清单复核口径一致：仅国际版（workbuddy.ai 账号/客户端），国内版按标准积分扣、不参加；官方未公布今天具体截止时刻，也未公布每日上限。社区有注册即受限的报告、也有多账号正常的，讲法不一致——用现有国际版账号试即可，别批量开新号。国际版 DeepSeek V4.1 Flash 零积分则到 12 月 31 日。</p>
+<p class="meta">零积分使用，今天（12-26）截止、具体时刻未公布；仅国际版客户端，不发 API Key<br>来源：WorkBuddy 国际版官方公告口径，12-24/25 经多家清单复核 · 2026-12-26</p>
+<a class="btn ghost" href="https://blog.8ooc.cn/posts/workbuddy-free-models-intl-vs-cn/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源权重</span> 商汤 SenseNova Decision 4B 开源：GGUF 量化版已上架，Q4 约 3.24GB 显存本地跑</h3>
+<p class="detail">商汤 12 月 23 日宣布开源 SenseNova Decision 4B，12 月 24 日补上 Q8/Q4 GGUF 量化版。它不是聊天模型，而是决策头：给问题+候选答案（可带图片/视频），一次前向直接输出各选项概率、真假分数、边界框或视频时间区间，适合 Agent 选动作、内容分类、片段定位。权重与推理代码 Apache 2.0；BF16 约 9.09GB，GGUF Q8 约 4.5GB（约 6.2GB 显存，RTX 3060 8GB/Mac mini 可跑），Q4 约 2.76GB（约 3.24GB 显存），另需加载 0.67GB 视觉投影。官方称 Decision Index 总分 77.41、视觉项同量级第一——厂商自评、无第三方复现，且它不生成解释文字，判断后仍要普通大模型干活。</p>
+<p class="meta">权重+代码免费，Apache 2.0；GGUF Q4 约 3.24GB 显存，本地可跑<br>来源：商汤官方新闻稿 12-23 与模型卡，量化版 12-24 上架经媒体读卡核对 · 2026-12-26</p>
+<a class="btn ghost" href="https://poixeai.github.io/blog/posts/zh/sensenova-decision-4b/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源权重</span> 日本 LLM-jp-4.2-8B 开源：Apache 2.0，GGUF 5.5GB 本地跑，训练数据一并放出</h3>
+<p class="detail">日本国立情报学研究所（NII）大模型研发中心 12 月 25 日发布 LLM-jp-4.2 系列首个模型 8B Thinking 版：8.59B 参数、65,536 上下文，主打日语+英语+编程。权重 Apache 2.0 免费下载，同时放出 FP8 版、GGUF 版（Q4_K_M 约 5.5GB，llama.cpp 本地可跑）、EAGLE-3 投机解码草稿模型，以及可公开的 SFT/DPO/RL 后训练数据集。官方称综合分从上一代 55.45 升到 67.14——官方自评。模型卡明确写了这是研发模型、不建议直接上生产服务；32B-A3B 与 33B 版说准备好再放。学日语或研究后训练的可以下，中文场景不是它的主场。</p>
+<p class="meta">权重+数据免费，Apache 2.0；GGUF Q4 约 5.5GB，本地可跑，研发模型勿直接上生产<br>来源：NII 官方发布 12-25 与 Hugging Face 模型卡 · 2026-12-26</p>
+<a class="btn ghost" href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源权重</span> 范式智能 Phai-E1 开源：4B 端侧机器人规划模型，Apache 2.0，离线可跑</h3>
+<p class="detail">据 12 月 25 日报道，范式智能发布并开源端侧机器人规划模型 Phai-E1：4B 参数，基于 Qwen3.5-4B 后训练，规划与控制分离，主打本地部署、完全离线环境下的长程任务规划与异常重规划。官方称 LIBERO 基准成功率从 0.53 提到 0.75——厂商口径。权重 bf16 约 9.1GB，Apache-2.0，已上 Hugging Face 与魔搭，配套 PhanthyMotus 框架与 MCP 总线。普通人用不上，但做机器人/具身 Agent 的多了一个可离线跑的免费规划器，不用把数据发云端。</p>
+<p class="meta">权重免费下载，Apache 2.0；约 9.1GB，16GB 以上内存端侧设备可部署<br>来源：据共识智能 12-25 报道，权重上架 Hugging Face/魔搭 · 2026-12-26</p>
+<a class="btn ghost" href="https://info.consensusai.tech/news/1582" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> freecode 免费编程 Agent：不用 Key 不用绑卡，Gemini Helium 限时周额度（条款要看清）</h3>
+<p class="detail">赞助商买单的免费编程 Agent freecode（网页+桌面端）12 月 19 日官方宣布接入 Gemini Helium 限时免费，12 月 25 日经优惠清单复核仍在：不用 API Key、不用订阅、不用绑卡，未登录可先试一个项目最多 3 条提示；登录后 DeepSeek V4.1 Flash 与 Muse Ember 1.1 有共享每日额度（首次请求后 24 小时重置），Gemini Helium 有单独的限时周额度（首次使用后 7 天重置），界面里有标注清楚的赞助卡片。冷水两条：每日额度具体数字官方未公布；竞品 11 月核对其条款称含完整项目快照的训练授权——敏感/公司代码别放进去，只拿公开或练手项目试。</p>
+<p class="meta">免费使用，不用绑卡/Key；每日额度数字未公布，Helium 为限时周额度<br>来源：freecode 官方博客 12-19，12-25 经优惠清单复核；条款风险据竞品核对 · 2026-12-26</p>
+<a class="btn ghost" href="https://freecode.sh/blog/gemini-helium" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费API层</span> TokenRouter 两款模型标价 $0：免费 DeepSeek 已换成 1214 版，限额官方未公布</h3>
+<p class="detail">API 聚合平台 TokenRouter 官方目录里有两款 $0 模型，12 月 23 日免费 DeepSeek 已从 1017 版换成 deepseek/deepseek-v4.1-flash-1214-free，另一款是 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free，输入输出都标 $0/百万 Token，OpenAI 兼容接口。12 月 24 日额度追踪站把它列为新核实条目，但也写明：免费限额、截止日、是否绑卡官方都没公布，未核实。共享 API 代理的通病要记住：敏感内容不要发，稳定性与并发不保证，别拿它跑生产；先小流量试，盯着用量页。</p>
+<p class="meta">两款模型 $0 标价；限额/截止/绑卡官方未公布，共享代理勿发敏感内容<br>来源：TokenRouter 官方模型目录，12-24 经额度追踪站复核 · 2026-12-26</p>
+<a class="btn ghost" href="https://www.tokenrouter.com/models/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> 超算互联网纠偏+收窗：注册免费是 1000 万 Token 不是 1 亿，0.1 元首单最高 1 亿，12 月 31 日截止</h3>
+<p class="detail">本刊第 3 期报过 SCNet 新客额度，这条是纠偏：近期多家聚合站写「新用户免费领 1 亿 Token」，官方活动页口径（12 月 22 日核实）是新用户注册免费领 1000 万 Token（GLM-5.3-Flash，30 天有效、每账号 1 次、需实名、不绑卡）；1 亿是新客首单 0.1 元量包的最高档（6 款选 1，每天 10:00 开抢、限购 1 次、30 天有效），不是免费送。活动到 12 月 31 日 23:59，只剩 5 天。最大的坑官方写在规则里：赠送额度用完会自动扣现金余额——账户里别留大额余额，或给 Key 设用量上限。</p>
+<p class="meta">注册免费 1000 万 Token（30 天有效）；0.1 元首单最高 1 亿；12-31 截止，赠额用完自动扣余额<br>来源：SCNet 官方活动页口径 12-22 核实，聚合站「免费 1 亿」说法不成立 · 2026-12-26</p>
+<a class="btn ghost" href="https://blog.8ooc.cn/posts/scnet-free-10m-tokens/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> TRAE 国内版每日签到已调低：免费用户 50 积分/天（旧帖写的 100 已过期）</h3>
+<p class="detail">常青条目口径变化，12 月 24 日核实、25 日社区帖仍在确认：TRAE 国内版每日签到免费用户 50 积分/天、会员 150 积分/天，签到积分 31 个自然日有效，入口在客户端头像菜单手动点（不会自动弹）。旧帖里写的每日 100/200 积分已过期，别按旧数字算账。每月登录另送 500 积分（当月有效）仍在。顺带一提，同日核实的商汤小浣熊免费版每日 300 积分（0 点重置、不累计、仅标准模型）也在，两个都是「漏签就漏领」的类型，适合已经在用的人顺手点，不值得为它专门装。</p>
+<p class="meta">免费用户签到 50 积分/天，31 天有效；每月登录另送 500 积分<br>来源：TRAE 官方社区支持口径，12-24 核实清单复核 · 2026-12-26</p>
+<a class="btn ghost" href="https://blog.8ooc.cn/posts/daily-checkin-credits/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源权重</span> OpenAI 开源 openai-fm 更新：语音演示站代码 MIT 免费，但调用要自备付费 Key</h3>
+<p class="detail">AI增长社黄金窗口里冒头的官方开源更新：OpenAI 的 openai.fm 语音演示站代码（openai/openai-fm，MIT）12 月更新，演示已切到 Realtime API 的 gpt-realtime-2.1-mini，旧 Speech 模型 2027 年 1 月 6 日停服。代码免费克隆：Next.js 应用，输入脚本选声音与风格、下载 24kHz WAV，还能导出 Python/TypeScript 等多语言调用代码。但要泼冷水：自己部署播放/下载需要自备 OpenAI API Key 并产生 API 费用，免费的只是代码不是语音额度；Realtime 是对话模型，可能改词或回应脚本里的指令，发布音频要标注 AI 生成。想学语音应用接法的可以拉下来看。</p>
+<p class="meta">代码免费，MIT；自部署需自备 OpenAI Key 并付 API 费，无免费语音额度<br>来源：OpenAI 官方 GitHub 仓库，AI增长社雷达 12-26 凌晨收录后回官方核实 · 2026-12-26</p>
+<a class="btn ghost" href="https://github.com/openai/openai-fm" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-25</h2><div class="card"><h3><span class="tag">开源权重+限时活动</span> 腾讯混元 Hy4.1 flash 正式发布并开源：WorkBuddy 限免至 2027 年 1 月 31 日，OpenCode 也限时免费</h3>
 <p class="detail">12 月 24 日腾讯混元正式发布 Hy4.1 flash 并同步开源权重（此前公测申请已在本刊第 7 期报过，这次是正式版+权重开放）。总参数 220B、每 Token 激活约 12B，100 万上下文，文本+图片输入，主打日常办公、前端编程和电脑操作；官方称比 Hy4 flash 提速 25%、总 Token 消耗降 30% 以上，OSWorld 2.1 电脑操作成功率 74.9%——均为厂商口径，无独立复现。普通人不用下权重（BF16 约 440GB、INT4 约 215GB）：WorkBuddy 里限免到 2027 年 1 月 31 日，OpenCode 昨天也宣布限时免费（截止日未公布）。API 本身收费，输入 0.5 元/百万 Token、输出 2 元，与上一代同价。许可证是自有 Tencent Hy License：一般使用免费，但年收入超 5000 万美元或月活超 1 亿的「模型即服务」厂商需另行书面授权。</p>
 <p class="meta">权重免费下载；WorkBuddy 限免至 2027-01-31，OpenCode 限时免费（截止未公布）；API 收费，商用大厂需另行授权<br>来源：腾讯混元官方模型卡（Hugging Face）12-24 发布，WorkBuddy/OpenCode 限免经多家媒体同日核对 · 2026-12-25</p>
 <a class="btn ghost" href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Claude 付费档免费额度重置今天 15:59 到期：不手动点就作废，2 倍用量持续到 1 月 4 日</h3>
@@ -215,40 +245,7 @@ footer a{color:#1a1d21}
 <a class="btn ghost" href="https://ai123.com/newshub/21092" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> AxForge：新账号每 30 天 300 万免费 Token，欧洲机房零留存（12-19 核实）</h3>
 <p class="detail">常青条目，12 月 19 日目录核实仍在：欧洲推理服务 AxForge 官方页面写明每个新账号每 30 天含 300 万 serverless Token，可用于 Qwen3.8-27B、GLM-5.3-Flash、DeepSeek V4.1 Flash 等模型，OpenAI 兼容接口，机房在斯德哥尔摩与马拉加，官方称提示词不落盘、不用于训练。门槛是需要一次卡验证（官方称不扣费），与部分目录标注的免卡口径不一致，以官网为准；额度用完即停、不自动续费，付费套餐会替代免费额度。</p>
 <p class="meta">每 30 天 300 万 Token；需卡验证（官方称不扣费）；欧洲机房，官方称零留存<br>来源：AxForge 官方页面（12-19 核实口径） · 2026-12-20</p>
-<a class="btn ghost" href="https://axforge.ai/cheap-llm-inference/" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-19</h2><div class="card"><h3><span class="tag">开源模型</span> Meta Muse Glimmer 1.5：30B 多模态 Apache 2.0 开源，单张消费卡本地跑</h3>
-<p class="detail">12 月 18 日 Meta 发布，30B 稠密多模态模型，图文视频输入、1M 上下文，主打本地 Agent 与编程。官方同时放出 INT4/NVFP4 量化版和开源推理包 muse-inference，4-bit 版约 22GiB 权重，24GB 显卡（RTX 4090 等）或 32GB Mac 可跑。据 Artificial Analysis 同日评测，其智能指数 31 分为 40B 以下开源模型最高，基准细节仍以厂商与第三方首日数据为主。Meta 自己暂未在 API 上托管它，路径就是本地下载。</p>
-<p class="meta">Apache 2.0 免费下载、可商用、无营收门槛；需 24GB 显存或 32GB 内存起步<br>来源：Meta 官方博客（12-18） · 2026-12-19</p>
-<a class="btn ghost" href="https://research.meta.ai/blog/muse-glimmer-1-5" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> AMD Token Factory 免费 API：DeepSeek 换上 1214 新版，每日额度重置不用绑卡</h3>
-<p class="detail">AMD 中国站的共享免费模型 API 12 月 18 日更新名单：DeepSeek-V4.1-Flash 换成 1214 版（下线 1017 版），同池还有 Qwen3.8-27B、GLM-5.3-Flash、MiMo-V2.6-Flash、Gemma-4-31B-IT 等，OpenAI 兼容接口，改个 base_url 就能接现有工具。额度按点数计、每天北京时间 0 点重置，具体点数因账号而异、官方不保证固定数；典型限流约每账号 20 次/分钟。条款写明只供评估开发、禁止生产与转售，一人一 Key。</p>
-<p class="meta">免费、不用绑卡；每日点数额度 0 点重置（因账号而异）；中国站账号，禁止转售/生产用途<br>来源：第三方免费 API 目录实测核实（12-17 探活、12-18 名单变更） · 2026-12-19</p>
-<a class="btn ghost" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/amd-token-factory/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Google Vids：免费 AI 视频从每月 4 条提到 25 条，到 2027 年 1 月 31 日</h3>
-<p class="detail">Google 12 月 16 日官方宣布的季节活动：个人 Google 账号和 Workspace 账号都能在 Vids 里免费生成最多 25 条 AI 视频，平时免费档只有每月 4 条。视频用 Omni 2.1 Flash、配乐 Lyria 3.5，从 vids.new 进。要注意官方没说清 25 条是每月还是整个活动期总共，先按总共 25 条规划着用；生成内容的使用范围以 Vids 条款为准，别直接拿去做付费广告。</p>
-<p class="meta">最多 25 条免费生成，至 2027-01-31；需 Google 账号；25 条口径（每月/总共）官方未明说<br>来源：Google 官方博客（12-16） · 2026-12-19</p>
-<a class="btn ghost" href="https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新户赠额</span> 讯飞星火 X2.6：新用户 10 亿 Token 据汇总 12 月 20 日截止</h3>
-<p class="detail">国内额度里关窗最近的一条：据 12 月 18 日第三方福利汇总，讯飞 10 亿 Token 活动 12 月 20 日截止（12 月 6 日核到的口径，官方活动页为准）。额度只限星火 X2.6 一个模型，个人实名加建 API Key 领取。最大的坑在领取弹窗默认勾选「用完转按量计费」，不取消的话额度用完就开始扣钱，领之前先把勾去掉。名额和进度官方页实时显示，别拖到最后一天。</p>
-<p class="meta">10 亿 Token（仅 X2.6）；需实名；据汇总 12-20 截止；务必取消默认的用完转按量计费<br>来源：据 All Agent 百科 12-18 福利汇总报道，官方口径待活动页核对 · 2026-12-19</p>
-<a class="btn ghost" href="https://www.allagent.wiki/blog/ai-freebies-20261218/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> 面壁 ModelBest：四款 MiniCPM 视觉/OCR 模型限时免费，新注册送 100 积分</h3>
-<p class="detail">面壁开放平台价格页把 MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型（256K 上下文，看图看视频）和 MiniCPM-OCR-1.0、MiniCPM-OCR-Jev 两款文档模型都标成输入输出限时免费，12 月 15 日核对官网价格页确认，12 月 17-18 日在国内福利汇总里走热。新注册另送 100 积分。官方没公布限免截止日，只说价格变动提前一周公告；调用时模型 ID 写错可能切到付费模型，接入前对一遍价格页。</p>
-<p class="meta">四款模型输入输出限时免费，截止日未公布；新注册送 100 积分；视觉模型限流 30 次/分钟<br>来源：按 ModelBest 官网价格页核实（12-15 核对） · 2026-12-19</p>
-<a class="btn ghost" href="https://vpslu.com/yangmao/modelbest-minicpm-v47-ocr-free-api.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> Thinking Machines Inkling Interaction：免费实时语音视频试玩，仅限美国成年用户</h3>
-<p class="detail">12 月 17 日开放的免费 playground：模型边听边看边说，还能把任务分叉到后台 Agent 去做图表、幻灯片、单页 HTML。每天最多 15 次、每次 6 分钟。门槛写清楚：仅限身在美国的 18 岁以上用户，需 Tinker 账号并验证支付方式（可能有预授权占用、不实际扣费）；做出来的东西只活在本次会话里、不能导出。国内用户暂时只能等 API 候补名单。</p>
-<p class="meta">免费试玩 15 次/天、每次 6 分钟；仅美国 18+，需验证支付方式；产物不可导出<br>来源：据 Thinking Machines 官方发布报道（12-18） · 2026-12-19</p>
-<a class="btn ghost" href="https://news.sulat.com/2026/12/18/inkling-interaction/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源模型</span> Ollama 上架 MolmoWeb2：2B 到 27B 浏览器 Agent 本地一条命令拉取</h3>
-<p class="detail">Ai2 的开源浏览器 Agent MolmoWeb2 12 月 18 日登上 Ollama 库，2B/4B/9B/27B 四个尺寸、Apache 2.0、256K 上下文，量化版从 2.0GB 起，ollama pull 就能下。模型看网页截图决定点哪打什么，真正动手的是 Ai2 的 Chrome 扩展加一个本地 Python 服务，所以还得装扩展、只能访问白名单里的约 550 个站点。官方明确说没针对登录支付训练，别给它账号密码，本地服务也只绑 127.0.0.1。</p>
-<p class="meta">Apache 2.0 免费下载；需 Ollama 0.40.24+ 与 Chrome 扩展；勿用于登录/支付页面<br>来源：据 Ollama 发布说明与 Ai2 模型卡报道（12-18） · 2026-12-19</p>
-<a class="btn ghost" href="https://geekbyte.com/post/ollama-0-40-24-molmoweb-2-browser-agent/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Qoder Developer Pass：开源贡献者免费领 1 个月 Ultra（20,000 Credits）</h3>
-<p class="detail">Qoder 官方长期开放的开发者支持计划，12 月 18 日仍在受理：开源维护者和活跃贡献者通过审核后，非付费用户得 1 个月 Ultra 含 20,000 Credits（官方标称价值 200 美元），已付费用户得 3 个月有效的 20,000 叠加包，到期自动回免费档、不自动续费。门槛是 GitHub 账号满 2 年、近 90 天有公开开源活动，再满足一项贡献标准（如维护项目合计 1,000 星、月下载 5 万、年合并外部 PR 20 个）；审核 5-7 个工作日，只通知通过者。</p>
-<p class="meta">1 个月 Ultra / 20,000 Credits；需审核，GitHub 满 2 年+贡献门槛；不自动续费<br>来源：Qoder 官方文档（12-18 核实仍在受理） · 2026-12-19</p>
-<a class="btn ghost" href="https://docs.qoder.com/events/opensource" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> 无问芯穹 EvoInf：三个推理优化 Agent 全开源，国产芯片首日适配</h3>
-<p class="detail">12 月 17 日发布的开源社区 EvoInf，首批开源 EvoKernel（算子优化）、EvoInfer（端到端推理优化）、EvoEngine（专属推理引擎构建）三个 Agent 项目，代码都在 GitHub，首日完成昇腾、沐曦、海光、摩尔线程四大国产芯片适配。官方称 GLM-5.3-Flash 单并发下端到端加速 2.2-4.2 倍，数字为厂商自报。偏基础设施向，普通用户用不上，做国产卡推理优化的团队值得拉下来看。</p>
-<p class="meta">GitHub 开源免费；面向推理基础设施开发者；加速数字为厂商自报<br>来源：据量子位/华尔街见闻报道（12-17 发布、12-18 报道） · 2026-12-19</p>
-<a class="btn ghost" href="https://pandaily.com/infinigence-ai-evoinf-open-source-community-ascend-metax-hygon-moore-threads" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> Impulse AI：每月 100 次免费 API 调用的机器学习 Agent，不用绑卡</h3>
-<p class="detail">12 月 15-18 日走热的 ML 工程师 Agent：通过远程 MCP 接进 Claude Code、Codex 等工具，你描述想预测什么，它自己清洗数据、训练评估、把模型部署成 API。免费档每月 100 次预测调用加每周 1 倍构建额度，构建测试重训都免费，注册不用绑卡；超出后 50 美元/千次。适合拿自己的表格数据快速试一个预测模型，数据要发到对方服务，敏感数据先想清楚。</p>
-<p class="meta">免费档 100 次调用/月，不用绑卡；超出 $50/千次；数据需上传到其服务<br>来源：Impulse AI 官方站定价（12-18 核实） · 2026-12-19</p>
-<a class="btn ghost" href="https://www.impulselabs.ai/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> LayerPx：Product Hunt 日榜第一的计划树工具，官方称全部功能永久免费</h3>
-<p class="detail">12 月 17 日拿下 Product Hunt 日榜第一（501 票）：把零散笔记、语音转述或 AI 回答粘进去，自动整理成目标-分支-下一步的可视化计划树。12 月 18 日核对官网，官方写明全部功能永久免费、免费档不设功能墙。对普通人最实用的点是把脑子里一团乱麻变成能推进的清单；新工具，长期是否真永久免费以官方后续口径为准，重要数据自己留备份。</p>
-<p class="meta">官方称全部功能永久免费；需注册账号；新产品，数据请自留备份<br>来源：按 LayerPx 官网与 Product Hunt 记录核实（12-18） · 2026-12-19</p>
-<a class="btn ghost" href="https://creativesite.in/layerpx-ai-tool/" target="_blank" rel="noopener">直达链接 →</a></div>
+<a class="btn ghost" href="https://axforge.ai/cheap-llm-inference/" target="_blank" rel="noopener">直达链接 →</a></div>
 <p><a class="btn ghost" href="../">← 回首页</a></p>
 <footer>联系：<a href="mailto:support@dafaworks.com">support@dafaworks.com</a><br>
 X：<a href="https://x.com/tudou9519">@tudou9519</a><br>© 2026 Dafa Works</footer></main></body></html>

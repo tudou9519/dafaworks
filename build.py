@@ -89,6 +89,12 @@ index = head('Dafa Works — 每天一份能用的免费信息',
     <p>生产日志、结算数据与巨头接入，每条标来源与日期。每天随日报刷新。</p>
     <span style="color:#b3541e;font-size:14px;font-weight:600">打开案例库 →</span>
   </a>
+
+  <a class="card" href="https://www.douyin.com/video/7713510135959670042" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit">
+    <h2 style="margin:0 0 6px;font-size:19px">推荐视频 · 三分钟跨两省，陕西人坐船来山西赶集</h2>
+    <p>黄河古渡坐船跨省赶集，秦晋交界集市的烟火气。作者：抖音「庄户雄」，时长 1 分 42 秒，2026-11-30 发布。</p>
+    <span style="color:#b3541e;font-size:14px;font-weight:600">到抖音看视频 →</span>
+  </a>
 {FOOTER}</main></body></html>"""
 
 def pack_page(title, desc, intro, issues, keep_tags=None, days=None):

@@ -25,8 +25,38 @@ footer a{color:#1a1d21}
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>近 7 天 AI 免费额度清单</h1>
 <p class="sub">从 dafa · AI 免费资讯日报近 7 天存档汇总，含已收窗条目，每条看日期与截止时间。每天上午随日报刷新。</p>
-<p class="sub">共 71 条，更新于 2026-12-27。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
-<h2>2026-12-27</h2><div class="card"><h3><span class="tag">免费API层</span> MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space</h3>
+<p class="sub">共 71 条，更新于 2026-12-28。窗口与额度以官方页面为准，领前看清有效期与是否自动转付费。</p>
+<h2>2026-12-28</h2><div class="card"><h3><span class="tag">免费API层</span> 小红书 Dots API 当前免费体验：512K 多模态模型不用绑卡，恢复收费前会提前告知</h3>
+<p class="detail">小红书 Dots Studio 的 dots3-note-prev 官方接口文档 12 月 27 日核实仍写「免费体验、暂不收费」：原生支持文本、图片、视频、音频输入，官方标注 512K 上下文，单 Key 限流 60 次/分钟、150 万 Token/分钟，手机号或小红书扫码登录就能建 Key，文档未提绑卡。标价是输入 0.14、输出 0.28 美元/百万 Token，恢复收费前官方称会通过官网和 API 页面提前告知，具体截止日未公布。两个坑先说清：社区实测输入到约 39.3 万 Token 就返回 400，实际窗口比 512K 小，配置时保守留余量；认证头用 api-key 而不是常见的 Bearer，只给 Base URL 和 Key 两栏的客户端要先点测试连接验证。权重本身也已 Apache 2.0 开放，想自部署的另说。</p>
+<p class="meta">当前免费体验暂不收费，截止未公布；不用绑卡，单 Key 60 RPM / 150 万 TPM<br>来源：Dots 官方接口文档 12-27 核实（经多家实测转述核对） · 2026-12-28</p>
+<a class="btn ghost" href="https://dots.ai/platform/docs" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Codex 第三次圣诞重置今早应到账：连送三天，付费用户先看用量页确认</h3>
+<p class="detail">OpenAI 的 Codex 负责人 Tibo 在 X 上连着宣布圣诞重置：12 月 25 日、26 日各一次全局重置，第三次宣布在 12 月 27 日太平洋时间下午 4 点前落地，换算北京时间是今天（12 月 28 日）早上 8 点前。重置是自动的、不用点任何按钮，把覆盖的用量直接顶回 100%，不叠加、也不能存起来以后用；他还暗示可能连着几天每天重置，但那只是回复里的玩笑口径、不是承诺。要注意：这是员工社交帖而非帮助中心公告，覆盖哪些套餐官方没公布，免费档未被点名；帮助中心只确认免费重置属酌情发放、无固定排期，且付费即时重置目前暂停购买。今早先打开 ChatGPT 设置里的 Usage 或 Codex 里 /usage 看一眼，回到 100% 就是到账了。</p>
+<p class="meta">第三次重置宣布 12-27 16:00 PST 前（北京时间今早 8 点前）；自动到账不叠加，覆盖套餐以用量页为准<br>来源：OpenAI Codex 负责人 Tibo 的 X 帖（12-26），多家 12-27 核对转述 · 2026-12-28</p>
+<a class="btn ghost" href="https://aitoolsthisweek.com/codex-usage-reset" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费模型</span> 蚂蚁 Uni-Merge 十合一开源：10 个专家模型免训练合并，Apache 2.0 带官方 GGUF</h3>
+<p class="detail">蚂蚁 inclusionAI 12 月 27 日凌晨在 Hugging Face 放出 Uni-Merge-Qwen4-35B-A3B-General-10in1：把 10 个 Apache 2.0 的专家微调（3 个完整 BF16 + 7 个 LoRA/外科式适配器）用自家 CalibFlow 方法零再训练合并进一个 Qwen4-35B-A3B 稀疏 MoE 多模态模型，官方称零推理开销，19 项基准均分从 75.13% 提到 77.64%（团队自评、无独立复现，且 AIME 等个别项有下滑）。同日官方 GGUF 也上架：Q4_K_M 约 44GB 是推荐轻量版，Q8_0 约 59GB，llama.cpp 一行命令可拉。合并工具包 Uni-merge 本身也 Apache 2.0 开源，带 17 个基线方法。普通电脑跑不动 44GB，但有工作站或想学模型合并的人，这套权重加工具是完整的。</p>
+<p class="meta">权重与工具免费 Apache 2.0；Q4_K_M 约 44GB，分数为团队自评<br>来源：inclusionAI 官方 Hugging Face 模型卡与 GitHub，12-27 发布 · 2026-12-28</p>
+<a class="btn ghost" href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1-GGUF" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费模型</span> 微软 MoGe-4D 权重放出：普通视频重建动态 3D，免费下载但禁止商用、代码未放</h3>
+<p class="detail">微软 12 月 27 日把 MoGe-4D 权重发上 Hugging Face：约 12.7 亿参数、权重约 2.5GB，输入普通 RGB 视频或一堆无序照片，就能估出带真实尺度的 3D 场景、相机参数，并追踪点在空间里怎么动——三维加时间，所以叫 4D。下载不设门槛，但许可证是 CC BY-NC 4.0，只能研究和非商用，塞进产品不行。冷水也要说清：模型卡没给安装步骤和硬件要求，项目页写代码与 RigIDTrack 数据「合规审查中、即将放出」，没有日期；论文 11 月已公开。做 3D/视频研究的人可以先下权重存着，等代码；想马上跑通出效果的，今天还不行。</p>
+<p class="meta">权重免费下载 CC BY-NC 4.0（禁商用），约 2.5GB；代码与数据未放出<br>来源：微软官方 Hugging Face 模型卡，12-27 发布 · 2026-12-28</p>
+<a class="btn ghost" href="https://huggingface.co/microsoft/MoGe-4D" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Replit Pro 免费两个月到 12月31日：不用绑卡，但只限合格企业邮箱新注册</h3>
+<p class="detail">Replit 官方节日活动页（12 月 27 日复读核实）：12 月 10 日到 31 日太平洋时间 23:59 之间，用合格企业域名邮箱新注册并验证，即得两个月 Pro 免费，从验证时刻起算，不用绑卡。Pro 月付价 100 美元，含最多 15 个 builder、10 个并行 Agent 任务和可结转的工作区积分。门槛卡在邮箱：个人邮箱（Gmail 等）明确不合格，已绑付费订阅的邮箱也不行，哪些企业域名算合格由 Replit 判定，每人限一次、不可转让。没有企业邮箱的就别折腾了；有的本周内注册，过期不候。</p>
+<p class="meta">Pro 免费 2 个月不用绑卡，12-31 23:59 PST 截止；仅合格企业邮箱新注册<br>来源：Replit 官方节日活动页，12-27 复读核实 · 2026-12-28</p>
+<a class="btn ghost" href="https://replit.com/holiday-promo-2026" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费API层</span> Fish Audio 语音两模型在 Vercel 网关免费到 12月31日：合成与转写都零价</h3>
+<p class="detail">Vercel 官方更新日志写明：Fish Audio 的 S3 Pro 文字转语音和 Transcribe 2 Pro 语音转文字（带说话人分离和词级时间戳）在 AI Gateway 上作为上线活动免费到 12 月 31 日，一把网关 Key 就能调、不用再开 Fish Audio 账号。另有一个 fish-audio/s3-pro-free 是 Fish 自家免费端点，同模型但更慢、无延迟与可用性保证，适合批处理不适合实时语音。12 月 27 日复读官方页口径未变。做语音 Agent 或批量配音/转写的，这三天把能跑的批处理先跑完；注意文本按 UTF-8 字节计，中文每字字节数比英文多，恢复收费后成本算法不一样。</p>
+<p class="meta">两模型零价到 12-31，需 Vercel AI Gateway Key；免费端点版更慢无保障<br>来源：Vercel 官方更新日志（12-02 发布，12-27 复读核实） · 2026-12-28</p>
+<a class="btn ghost" href="https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> WorkBuddy 国际版 DeepSeek V4.1 Flash 免费到 12月31日：零积分，国内版不参加</h3>
+<p class="detail">WorkBuddy 国际版 12 月 14 日宣布 DeepSeek-V4.1-Flash-1214 上线并把免费窗从 12 月 14 日延到 12 月 31 日，12 月 26–27 日多家复核仍有效：在国际版桌面端选这个模型聊天或跑任务不扣积分，不用绑卡。限制说清：只限国际版，国内版有自己的规则、没宣布这个免费窗；官方没公布每日 Token/请求上限和截止时区，客户端版本号可能还显示旧的，认准模型名和免费/0.00x 标识再发任务；这是应用内免费、不是免费 DeepSeek API，不给 Key。只剩三天，排好的长任务别拖到 31 号最后时刻。</p>
+<p class="meta">国际版内零积分到 12-31，不用绑卡；国内版不参加，上限与时区官方未公布<br>来源：WorkBuddy 国际版官方 X 宣布（12-14），12-26/27 复核 · 2026-12-28</p>
+<a class="btn ghost" href="https://rewardvane.com/news/55823fe5-3e9e-49e2-8ecd-03cd63c541f6" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> 顺德算力体验券个人 5000 万词元：政府发额度先领先得，材料口径先问清再申</h3>
+<p class="detail">顺德区政务服务和数据管理局 12 月 4 日上线的「免申即享」清单里有「免费词元服务」：个人可申 5000 万词元（Token），一人公司/小微/学校 1 亿，大型企业 4 亿，总量 3 万亿先领先得、用完即止，官方未公布截止日；12 月 24 日核实仍在。申领表单要选类型、写至少 100 字用途、从 16 款模型（通义 12 款加 DeepSeek 4 款，据 12 月 22 日表单核验）里选一款，个人要交任一 AI 工具近 7 天 Token 使用量截图，审核通过后在 i顺德小程序领 API 接口。提醒：材料要求在三个官方渠道口径不完全一致，属地资格也没完全写明，每人限申一次——非顺德的先电话咨询再填，别把唯一一次机会试填浪费掉。</p>
+<p class="meta">个人 5000 万词元先领先得，限申一次；需近 7 天用量截图，属地口径先咨询<br>来源：顺德区政务平台「算力体验券」栏目，12-24 核实 · 2026-12-28</p>
+<a class="btn ghost" href="https://sjysst.shunde.gov.cn/page/modelService/index.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> 蚂蚁数科 Token Plan 新客免费版 1000 Credit：约 2000 次对话或 48 张图</h3>
+<p class="detail">蚂蚁数科大模型服务平台 DTMaaS 的 Token Plan 套餐页有标价 0 元的新客免费版：新客户限领一次 1000 Credit，官方估算约合 2000 次文本对话、或 48 张高清图、或 10 秒视频——三种共用一份预算、不能叠加算。12 月 27 日核实该免费版仍在。用法上注意：积分要用 Token Plan for Agent 专属 Key 调用，按量付费的 Key 走另一套账单、抵不了这些积分；领取时认准 0 元免费版，旁边的探索版是 29 元/月付费订阅。邀请类额外积分本站不收、不放邀请链接，只报这份无条件新客额度。</p>
+<p class="meta">新客 1000 Credit 限领一次；须用 Token Plan 专属 Key，认准 0 元免费版<br>来源：蚂蚁数科 DTMaaS 官方套餐页，12-27 核实（经额度清单转述） · 2026-12-28</p>
+<a class="btn ghost" href="https://tiennm99.github.io/penny-pincher-provider/provider/ant-digital/" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> Prompt Finder 免费上线：浏览器本地语义搜 3800+ 提示词，查询不出本机</h3>
+<p class="detail">独立开发者 12 月 27 日在 Show HN 发布 Prompt Finder：把你的草稿提示词或任务描述贴进去，从 3800+ 条提示词库里按语义返回最相近的 5 条，覆盖文本、图像、视频三类。搜索全在浏览器本地跑，靠一个约 4MB 的嵌入模型（首次检索下载约 5MB 静态资源），查询文字不发服务器；不用注册、不用付费。库里多数来自 MIT/CC0/CC BY 的开源提示词仓库加站方自有条目，社区提示词质量参差，拿来当起点改、别整段照抄就用。适合「知道想要什么效果、不知道提示词怎么写」的人先找参考句式。</p>
+<p class="meta">完全免费零注册，本地搜索不上传查询；首次下载约 5MB<br>来源：Show HN 发布帖（12-27）与工具页核对 · 2026-12-28</p>
+<a class="btn ghost" href="https://aiservicesindex.com/tools/prompt-finder" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-27</h2><div class="card"><h3><span class="tag">免费API层</span> MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space</h3>
 <p class="detail">vLLM Semantic Router 团队 12 月 24 日发布 MOBIUS-1，30B 开放决策模型：读一遍文本/图片/视频/PDF，一次回答最多上千个带概率的类型化问题（选择、是/否、打分、抽取、定位等），不生成文字、输出 Token 为 0，适合 Agent 路由、分类、审核、评测这类「只要判断不要作文」的活。权重 BF16/FP8/INT4 三档 Apache 2.0 免费下载；更实在的是免费托管 API：到 app.vllm-sr.ai/keys 领 Key 即可调（据 12 月 25–26 日实测口径，每 Key 每分钟 20 次请求、6 万输入 Token、并发 2），Hugging Face Space 不用 Key 直接试。冷水：免费 API 条款据报道仅限研究评估、不可商用，且会记录请求；官方称 Decision Bench 95.14% 居首，是自家 API 自测、无独立复现。</p>
 <p class="meta">权重免费 Apache 2.0；免费 API 不用绑卡，每分钟 20 次/6 万输入 Token（实测口径），仅限研究评估<br>来源：vllm-sr 官方模型卡（Hugging Face）12-24 发布，限额经 12-25/26 多家实测核对 · 2026-12-27</p>
 <a class="btn ghost" href="https://huggingface.co/vllm-sr/mobius-1" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> Alma 全端 MIT 开源：多 Agent 工作台桌面+手机全放出，两天近五千星</h3>
@@ -209,37 +239,7 @@ footer a{color:#1a1d21}
 <a class="btn ghost" href="https://isaacus.com/pricing" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> Anthropic 开源 ClaudeForFoundationModels：苹果端侧框架里直接调 Claude</h3>
 <p class="detail">AI增长社今天黄金窗口的未认领切口之一：Anthropic 官方 Swift 包 ClaudeForFoundationModels 近期更新，把 Claude 接进苹果 Foundation Models 框架——和端侧模型同一套 LanguageModelSession API，流式、引导生成、工具调用都通。包本身免费开源，但调用 Claude 按 Anthropic API 正常计费，且需要 iOS/macOS 27 beta 与 Xcode 27 beta。做苹果 App 的开发者值得先把示例工程跑起来，普通用户无感。</p>
 <p class="meta">Swift 包免费；Claude 调用按 API 计费；需 OS 27 beta + Xcode 27 beta<br>来源：Anthropic 官方 GitHub 仓库（12-21 更新核实） · 2026-12-22</p>
-<a class="btn ghost" href="https://github.com/anthropics/ClaudeForFoundationModels" target="_blank" rel="noopener">直达链接 →</a></div><h2>2026-12-21</h2><div class="card"><h3><span class="tag">限时活动</span> 模思 MOSS：VL/Live 限免今天 15:00 收窗，明天 15:00 MOVA-1.1 音视频模型限免上线</h3>
-<p class="detail">MOSS 官方平台公告写明：MOSS-VL 系列与 MOSS-Live 1.1 的限时免费预计今天（12 月 21 日）15:00 恢复计费；紧接着明天 12 月 22 日 15:00，MOSS-MOVA-1.1 上线并限时免费，支持文生与首尾帧音视频同步生成。昨天本报写过 Live 收窗，今天的新信息是 VL 一并收窗、且 MOVA 接棒的时间与能力已官方确认。想试视觉理解的赶在今天下午前，想试音视频生成的明天蹲点。</p>
-<p class="meta">VL/Live 限免至 12-21 15:00；MOVA-1.1 12-22 15:00 上线限免，截止日未公布；需 MOSS 平台账号与 API Key<br>来源：MOSS 官方平台公告（12-21 核实） · 2026-12-21</p>
-<a class="btn ghost" href="https://platform.moss.cn/app/api-keys" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> 蚂蚁数科 DTMaaS 冬促：新客免费 2000 Credits，通调文本/图像/视频模型</h3>
-<p class="detail">12 月 19 日新核到的活动：蚂蚁集团旗下蚂蚁数科大模型平台 DTMaaS 支付宝冬促，符合条件的新客限领 1 份 2000 Credits，开通后 1 个月有效，一份额度通调文本、图像、视频、语音、向量等多类模型，官方估算约够 4000 次对话或约 96 张高清图或约 20 秒视频。领取要把活动链接发到支付宝消息里打开核验资格，再回平台建 Token Plan for Agent 类型 API Key。另有注册新客 1000 Credits 的常规档，与冬促包是两回事，以控制台为准。本站不放邀请链接，邀请类加赠不写。</p>
-<p class="meta">2000 Credits，新客限 1 份，开通后 1 个月有效；仅限支付宝冬促入口领取，资格以页面核验为准；中国大陆<br>来源：据赛博鸡蛋 12-19 核验蚂蚁数科官方活动页报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://jidan.si/free/586-antdigital-dtmaas-winter-free-2000-credits" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> Articul8 Bivia「10 亿免费 Token」：前 1 万名可领，折算约值 42 美元，是决策模型</h3>
-<p class="detail">这周海外传得最凶的大额赠额。12 月 20 日有作者逐字读了官方产品页：前 10,000 名早期用户最高领 10 亿 Token、无需订阅；但页面同屏标价每百万输入 Token 0.042 美元，10 亿折算约 42 美元。更关键的是 Bivia 是决策模型——读文本/图片/PDF/音视频后返回带置信度的结构化决策，不生成文章，当通用聊天模型会失望。官方未公布剩余名额与截止日，实际到账以账号余额为准。做 Agent 路由/判断环节的人值得领，普通聊天用户跳过。</p>
-<p class="meta">最高 10 亿 Token（约值 $42），前 1 万名；决策模型非通用 LLM；名额与截止日官方未公布<br>来源：据 DEV 社区 12-20 逐字核验 Articul8 官方产品页报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://dev.to/tomtoptomtop/1-billion-free-tokens-worth-42-reading-the-articul8-and-inception-fine-prdevtoolsapillmaiint-3fga" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Inception 1 亿免费 Token 更新：官方称 Mercury API 12 月 28 日停服，这周用完</h3>
-<p class="detail">创刊号收过 Inception 新账号送 1 亿 Token、无需绑卡。12 月 20 日核到实质变化：其官方快速开始页顶部横幅写明 Mercury API 正在下线，完整可用到 12 月 28 日，之后服务停止、Key 失效、平台数据删除。也就是说现在仍可注册领额度，但只剩一周使用期。已领的把批量评测/跑批排在这周，并提前导出要保留的数据；没领的除非有现成任务要跑，否则不必为一周窗口新接入。</p>
-<p class="meta">1 亿 Token 仍可领；API 12-28 停服、数据删除；无需绑卡，OpenAI 兼容接口<br>来源：据 DEV 社区 12-20 引 Inception 官方文档横幅报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://dev.to/tomtoptomtop/1-billion-free-tokens-worth-42-reading-the-articul8-and-inception-fine-prdevtoolsapillmaiint-3fga" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">开源模型</span> Loyal Pack of Pups：35B 三值权重 MoE 开源，整包 16.05GB，Apache 2.0</h3>
-<p class="detail">12 月 19 日 Loyal AI 在 X 官宣、权重上架 Hugging Face：基于 Qwen4-35B-A3B 的三值权重混合专家模型，含 Engram 查找表与分词器整包 16.05GB，而同模型 16 位存储约 111GB，官方称保留约 92% 基座分数、宣称低至 3.4GB 内存可跑（不同来源口径 8.8–16GB，以自己硬件实测为准）。Apache 2.0 许可，本地私有部署的门槛被压到消费级。分数为厂商自报，独立验证刚开始。</p>
-<p class="meta">Apache 2.0 权重免费下载，16.05GB；内存口径各源不一需实测；基准为厂商自报<br>来源：据 Loyal AI 12-19 官宣与 Hugging Face 上架报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://emergent.fm/items/101" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> LangChain raven-1：Agent 轨迹评估模型在 Vercel AI Gateway 免费到 12 月 31 日</h3>
-<p class="detail">Vercel 官方更新日志 12 月 18 日宣布：LangChain 的 raven-1 上架 AI Gateway，免费至 12 月 31 日。它不是聊天模型，而是给整个 Agent 运行轨迹打分的决策/评估模型，一次可读入消息、工具调用与结果全记录，上下文达 500 万 Token。用 AI SDK 构建 Agent 的人可以在年底前零成本把评估环节跑通，之后价格以 Vercel 页面为准。</p>
-<p class="meta">免费至 2026-12-31；需 Vercel AI Gateway 账号；评估模型，非通用对话<br>来源：Vercel 官方更新日志（12-18） · 2026-12-21</p>
-<a class="btn ghost" href="https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">新用户赠额</span> Arena API 老用户送 25 美元额度：仅限此前已注册账号，领取后 30 天有效</h3>
-<p class="detail">Arena API 12 月中旬向所有人开放后，12 月 18–19 日多家追踪确认：此前已注册的早期账号可领 25 美元全模型 API 额度，领取后 30 天有效，入口在 Arena 发的邮件里点 Claim 按钮。新注册用户没有这 25 美元，不要为此新开号。另有限时充值双倍额度（上限 250 美元）属付费活动，本站只报免费部分。官方未公布领取截止日，收到邮件的尽早领。</p>
-<p class="meta">$25 额度，仅限早期已注册账号；领取后 30 天有效；新号无此额度<br>来源：据 AI Promo Now 与社区 12-18/19 核实报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://www.aipromonow.com/en/promos/arena-api-early-users-25-credits" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费 API</span> 腾讯 EdgeOne Makers 免费版：每月 50 万内置模型 Token，免绑卡（12-20 核实仍在）</h3>
-<p class="detail">长期免费档，12 月 20 日免费额度目录复核仍在架：EdgeOne Makers 免费版每账号每月 50 万 Token，内置 DeepSeek、MiniMax、混元等模型经统一网关调用，兼容 OpenAI 与 Anthropic 协议，不用绑信用卡、不用自备各家 Key，同账号所有项目共享额度。适合给小项目/Agent 原型接模型接口。官方未写截止日，额度规则可能调整，以控制台为准。</p>
-<p class="meta">每月 50 万 Token，自动到账；免绑卡；仅限内置模型，自带 Key 调用不占此额度<br>来源：免费额度目录 12-20 复核与腾讯 EdgeOne 公开说明 · 2026-12-21</p>
-<a class="btn ghost" href="https://freetokens.custats.info/offers/tencent-edgeone-makers-free-llm-api.html" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">限时活动</span> Zapier MCP 工具调用限时免费：到 2027 年 1 月 5 日不扣 Tasks，免费版每天 250 次</h3>
-<p class="detail">Zapier 官方文档写明：2026 年 11 月 23 日至 2027 年 1 月 5 日美东中午，通过 MCP 的成功工具调用不消耗 Tasks 额度；免费版与试用账号每天最多 250 次，付费套餐不限次数。把 Claude/ChatGPT/Cursor 接到 Zapier MCP 后，可在窗口内零成本把跨应用自动化链路跑通。1 月 5 日后每次成功调用恢复扣 1 个 Task，搭工作流时按恢复计费后的成本规划。</p>
-<p class="meta">免费至 2027-01-05 美东中午；免费版 250 次/天；失败调用不扣额度<br>来源：Zapier 官方 MCP 文档（12-21 核实） · 2026-12-21</p>
-<a class="btn ghost" href="https://docs.zapier.com/mcp/usage" target="_blank" rel="noopener">直达链接 →</a></div><div class="card"><h3><span class="tag">免费工具</span> Tarry：MIT 开源的本地个人 Agent，手机发消息、家里电脑干活</h3>
-<p class="detail">12 月 20 日新上架的开源工具：Tarry 在自家电脑上运行 Claude Code 或 Codex，你从手机发消息派活，结果以待办、书签、日历与笔记形式落回桌面，数据留在本地而非云端聊天记录。MIT 许可免费。刚发布、独立评测还没有，适合愿意折腾本地 Agent 的人尝鲜；模型本身的调用费用仍按你自己的 Claude/Codex 账号算。</p>
-<p class="meta">MIT 开源免费；需自备电脑与 Claude Code/Codex 账号；新发布，稳定性未验证<br>来源：据 Fresh Weights 12-20 收录报道 · 2026-12-21</p>
-<a class="btn ghost" href="https://freshweights.com/launch/tarry-chat-with-a-personal-agent-running-on-a-home-pc/" target="_blank" rel="noopener">直达链接 →</a></div>
+<a class="btn ghost" href="https://github.com/anthropics/ClaudeForFoundationModels" target="_blank" rel="noopener">直达链接 →</a></div>
 <p><a class="btn ghost" href="../">← 回首页</a></p>
 <footer>联系：<a href="mailto:support@dafaworks.com">support@dafaworks.com</a><br>
 X：<a href="https://x.com/tudou9519">@tudou9519</a><br>© 2026 Dafa Works</footer></main></body></html>

@@ -46,12 +46,13 @@ footer a{color:#1a1d21}
 FOOTER = """<footer>联系：<a href="mailto:support@dafaworks.com">support@dafaworks.com</a><br>
 X：<a href="https://x.com/tudou9519">@tudou9519</a><br>© 2026 Dafa Works</footer>"""
 
-def head(title, desc):
+def head(title, desc, canonical):
     return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="baidu-site-verification" content="codeva-t1dMDFFRKT">
 <meta name="baidu-site-verification" content="codeva-1LqF6U7E8F">
 <meta name="baidu-site-verification" content="codeva-EmovkkyW62">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="{canonical}">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <style>{CSS}</style></head><body><main>"""
 
@@ -61,7 +62,8 @@ def top_items(issue, n=3):
         for it in issue['items'][:n])
 
 index = head('Dafa Works — 每天一份能用的免费信息',
-             'Dafa Works：每天更新的 AI 免费资讯与 Agent 付费协议资讯，只收最新、最热、能直接用的。') + f"""
+             'Dafa Works：每天更新的 AI 免费资讯与 Agent 付费协议资讯，只收最新、最热、能直接用的。',
+             'https://dafaworks.com/') + f"""
   <div class="brand">DAFA WORKS</div>
   <h1>每天一份能用的免费信息</h1>
   <p class="sub">不凑数、不炒冷饭。每天只收最新、最热、能直接领能直接用的，标清类型、限制、来源和直达链接。</p>
@@ -97,7 +99,7 @@ index = head('Dafa Works — 每天一份能用的免费信息',
   </a>
 {FOOTER}</main></body></html>"""
 
-def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
+def pack_page(title, desc, intro, issues, canonical, keep_tags=None, days=None):
     cutoff = None
     if days:
         cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=days-1)).isoformat()
@@ -116,7 +118,7 @@ def pack_page(title, desc, intro, issues, keep_tags=None, days=None):
 <a class="btn ghost" href="{html.escape(it['url'])}" target="_blank" rel="noopener">直达链接 →</a></div>""")
         if rows:
             blocks.append(f"<h2>{issue['date']}</h2>" + ''.join(rows))
-    return head(title, desc) + f"""
+    return head(title, desc, canonical) + f"""
 <div class="brand">DAFA WORKS · 免费资料包</div>
 <h1>{html.escape(title)}</h1>
 <p class="sub">{intro}</p>
@@ -129,13 +131,13 @@ free_ai, n1 = pack_page(
     '近 7 天 AI 免费额度清单',
     '近 7 天 AI 免费额度、限免窗口与新户赠额清单，附直达链接，每天刷新。',
     '从 dafa · AI 免费资讯日报近 7 天存档汇总，含已收窗条目，每条看日期与截止时间。每天上午随日报刷新。',
-    dafa_issues, days=7)
+    dafa_issues, 'https://dafaworks.com/packs/free-ai.html', days=7)
 
 x402_cases, n2 = pack_page(
     'x402 真实结算与巨头动态案例库',
     'Agent 付费协议 x402 的真实结算日志、市场数据与巨头接入案例，标来源与日期。',
     '从 x402 · Agent 付费协议日报存档汇总，只收真实结算、市场数据、巨头接入与生态数据四类硬信号。',
-    x402_issues, keep_tags={'真实结算', '市场数据', '巨头接入', '生态数据'})
+    x402_issues, 'https://dafaworks.com/packs/x402-cases.html', keep_tags={'真实结算', '市场数据', '巨头接入', '生态数据'})
 
 os.makedirs(os.path.join(BASE, 'packs'), exist_ok=True)
 open(os.path.join(BASE, 'index.html'), 'w').write(index)
